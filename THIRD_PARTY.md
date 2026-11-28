@@ -21,14 +21,13 @@ unmodified template_code_project snapshot at 04040a1e8eda0b31ce61db888cd1b3598f1
 its optimization-specific examples and publication identifiers are historical
 seed material, replaced in the current research tree.
 
-Generalized Notation Notation 4.1.0 is imported from
-ActiveInferenceInstitute/Generalized_Notation_Notation at
-46459949944e3217f8a6a804d4ff8c52829ef275. It declares CC-BY-NC-SA-4.0. Its license
-and the restrictions it places on its own material remain separate from the
-license of this repository's original code. Realizing Emptiness 3.0.0 is imported
-from docxology/realizing_emptiness at bd91fa1c230551180ed741d1951840e3628da35d and
-retains its own MIT license and third-party notices. Imported dependencies are
-installed as packages, rather than copied into this repository.
+The installed Generalized Notation Notation dependency is
+[GNN v5.2.0](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation/releases/tag/v5.2.0)
+on Python 3.12 through 3.14 and GNN 4.1.0 at
+`46459949944e3217f8a6a804d4ff8c52829ef275` on Python 3.11. GNN uses CC BY-NC-SA 4.0.
+The installed [Realizing Emptiness 3.0.1](https://github.com/docxology/realizing_emptiness/releases/tag/v3.0.1)
+dependency retains its MIT license and third-party notices. The package lock
+and executing-dependency receipt identify both exact installed source revisions.
 
 Fisher, Elizabeth L.; Sandved Smith, Lars; and Hohwy, Jakob:
 *Computational mechanisms of gratitude practice*, PsyArXiv version xm25y_v1,

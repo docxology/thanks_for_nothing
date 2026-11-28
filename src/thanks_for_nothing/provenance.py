@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import inspect
+import sys
 from dataclasses import dataclass
 from hashlib import sha256
 from importlib import import_module, metadata
@@ -85,19 +86,26 @@ class DependencyPin:
     module: str
 
 
+_GNN_COMPATIBILITY_PROFILE: Final = sys.version_info < (3, 12)
+
+
 DEPENDENCY_PINS: Final = (
     DependencyPin(
         "generalized-notation-notation",
-        "4.1.0",
+        "4.1.0" if _GNN_COMPATIBILITY_PROFILE else "5.2.0",
         "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
-        "46459949944e3217f8a6a804d4ff8c52829ef275",
+        (
+            "46459949944e3217f8a6a804d4ff8c52829ef275"
+            if _GNN_COMPATIBILITY_PROFILE
+            else "4a7cccce6d4d7cb483f00323ec5cdd79300f3464"
+        ),
         "gnn.parsers.markdown_parser",
     ),
     DependencyPin(
         "realizing-emptiness",
-        "3.0.0",
+        "3.0.1",
         "https://github.com/docxology/realizing_emptiness",
-        "bd91fa1c230551180ed741d1951840e3628da35d",
+        "b60bc5ab222fa27b4e4e3500bca4d8a29cb1966d",
         "modeling.registry",
     ),
 )

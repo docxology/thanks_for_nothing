@@ -1,5 +1,5 @@
-[NbConvertApp] Converting notebook /Volumes/GitVault/Local/worktrees/tfn-publication-20261022/notebooks/gratitude_absence.ipynb to notebook
+[NbConvertApp] Converting notebook /dev/shm/gnn-adjacent.pPoksq/thanks_for_nothing/notebooks/gratitude_absence.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
-[NbConvertApp] Writing 933858 bytes to /Volumes/GitVault/Local/tmp/tfn-release-20261022/canonical/notebook/gratitude_absence.executed.ipynb
-[NbConvertApp] Converting notebook /Volumes/GitVault/Local/tmp/tfn-release-20261022/canonical/notebook/gratitude_absence.executed.ipynb to html
-[NbConvertApp] Writing 958568 bytes to /Volumes/GitVault/Local/tmp/tfn-release-20261022/canonical/notebook/gratitude_absence.html
+[NbConvertApp] Writing 1007446 bytes to /dev/shm/gnn-adjacent.pPoksq/thanks_for_nothing/output/notebook/gratitude_absence.executed.ipynb
+[NbConvertApp] Converting notebook /dev/shm/gnn-adjacent.pPoksq/thanks_for_nothing/output/notebook/gratitude_absence.executed.ipynb to html
+[NbConvertApp] Writing 1032156 bytes to /dev/shm/gnn-adjacent.pPoksq/thanks_for_nothing/output/notebook/gratitude_absence.html

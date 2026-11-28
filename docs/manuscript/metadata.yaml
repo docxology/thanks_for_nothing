@@ -19,7 +19,7 @@ zenodo-draft: "https://zenodo.org/deposit/23402517"
 cover-image: "docs/manuscript/assets/emptiness-cover-v0.3.png"
 cover-alt: "An attentive figure in a connected landscape opens translucent representational frames; useful contours remain within an interdependent world."
 cover-credit: "Conceptual cover illustration generated with AI; not a scientific result."
-cover-kicker: "COMPUTATIONAL MODELS · CONCEPTUAL INQUIRY · REPRODUCIBLE RESEARCH"
+cover-kicker: "REPRODUCTION EDITION · SOFTWARE v0.11.1"
 cover-summary: "A source-grounded study of gratitude, absence and revisable representations. Synthetic experiments clarify enabling operations; human gratitude and realization require separate evidence."
 repository-url: "https://github.com/docxology/thanks_for_nothing"
 lang: en-US

@@ -11,8 +11,9 @@ authors:
   - name: "Daniel Ari Friedman"
     orcid: "0000-0001-6232-9096"
 publication:
-  doi: "10.5281/zenodo.23402517"
-  repository_url: "https://github.com/docxology/thanks_for_nothing"
+  doi_status: "Original manuscript and v0.11.0 software archive, 10.5281/zenodo.23402517"
+  repository_url: "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.1"
+  repository_label: "Software v0.11.1 reproduction"
 metadata:
   language: "en-US"
   geometry: "margin=12mm"

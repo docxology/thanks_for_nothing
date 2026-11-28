@@ -1,17 +1,17 @@
 [
   {
     "name": "gaze.json",
-    "sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
-    "gzip_sha256": "3c1b5dff473a03ad6dd0a0881d093f4d533bba8c7b1b60ce267ed17cc6d61da6"
+    "sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
+    "gzip_sha256": "79fb236bdf22a10fdb1ca32eeb2e0fb57265cfdc5331beaac2accfbf5034efe5"
   },
   {
     "name": "boundary_gaze.json",
-    "sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
-    "gzip_sha256": "4ab59300828ab24ce43aee37e2f2bfd2963997734d4e56185eb46cd909de455e"
+    "sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
+    "gzip_sha256": "7d990e6516210ff6a6e493a49627d17f4975001708cb454e76ba823c1beb4062"
   },
   {
     "name": "emptiness_practice.json",
-    "sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
-    "gzip_sha256": "fa3937e5a27364d64eaae4b20ccb16c96247eaebf24e1a5e4c30f0f8f2bfc7dd"
+    "sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
+    "gzip_sha256": "b4ef7be9d5e48db9c0dcddfe98ec709e9b858d4036c421af43cad6a7a0464cb4"
   }
 ]

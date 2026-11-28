@@ -1,5 +1,5 @@
 {
-  "document_sha256": "5925099d89269e123f2654a4f106d7ab92393953b454433667626a9d150ef163",
+  "document_sha256": "572fa2f6b03c10cff6733cc03c701608f505d8427297d22831dc7105c3fc7ffe",
   "artifact": {
     "key": "modelcard",
     "title": "GNN Bayesian graphical model and complete model cards",
@@ -9,7 +9,7 @@
     "svg": "frontmatter/gnn-model-card.svg",
     "pdf_sha256": "7411f5d40bc7136599476c05944b3a16e57e1b5cec5d366974cc0e46f7577aeb",
     "png_sha256": "b2c9e1d60b85e0861ac1c4f38f217cef0fa319f48e6f333aa0fd5b94dd252cf5",
-    "svg_sha256": "b23311fe9111a7cf1b2cab092e657ac39fa16c45d7a647a553d3dd9b8f65cf40",
+    "svg_sha256": "15f4273fdef7bc9c6001df1a4bc5dd374eb561cbf001430b448b333c5db8b5ea",
     "links": [
       [
         "Model inventory",
@@ -29,5 +29,5 @@
       ]
     ]
   },
-  "companion_sha256": "9010fea5980a8fc8d011c1923801097c9562107cd25fda9e6884ea1a70b4dfb7"
+  "companion_sha256": "17584f65f17d1b19b3dfd2ce5527d605a11a3a73cf1603594ddc4513dbfe5f23"
 }

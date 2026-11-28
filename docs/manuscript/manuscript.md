@@ -7,6 +7,8 @@ Selective positive recall reduces the declared optimism summary, while its predi
 
 # Introduction {#sec-motivation}
 
+*Reproduction edition.* This build uses the [v0.11.1 software release](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.1). The [archive DOI](https://doi.org/10.5281/zenodo.23402517) identifies the original manuscript and v0.11.0 software archive.
+
 A functioning channel can record no event ({{CONCEPT_A_NAME}}), whereas an unavailable record leaves an outcome unobserved ({{CONCEPT_B_NAME}}). An actual outcome can also be valued against a specified alternative ({{CONCEPT_C_NAME}}). The Realizing Emptiness proposal introduces a further task: examining a useful distinction's assumed intrinsic necessity and practicing its conditional use ({{CONCEPT_D_NAME}}). These operations motivate different questions about gratitude for avoided harm and for the conditions that enable inquiry. Their practical and mathematical consequences organize this study.
 
 Computational models provide a way to specify those consequences without assuming that their state variables are direct measurements of lived experience. Fisher, Sandved Smith, and Hohwy propose that gratitude practice can be represented as deliberate precision allocation to positive observations, followed by learning that changes world beliefs and an optimism-task readout [@fisher2025]. Their preprint also presents a modified Yarbus attention task as a proof of concept. A subsequent journal abstract describes the same broad research program [@fisher2026]. We inspect the archived preprint in full and the journal publication at abstract level; detailed reconstruction claims concern the preprint and its associated notebooks, not an assumed identical journal full text.

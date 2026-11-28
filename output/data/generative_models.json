@@ -1,6 +1,6 @@
 {
   "schema": "thanks_for_nothing.generative_models.v1",
-  "source_tree_sha256": "f71abc47a28ce38ed9047c0260af76b778b4c1c83ef011a833a5f796f1c81825",
+  "source_tree_sha256": "10deceabd72e374079a327049c72e623cb6c780dfe870269c3e96055cae3f671",
   "models": [
     {
       "model_id": "attention_process_233c0a933d51ca4f",
@@ -21,7 +21,7 @@
       "meaning": "Fixed process A; agent A is separate. B,D retain location/action semantics.",
       "uses": 3,
       "evidence_artifact": "data/attention.json",
-      "evidence_sha256": "f6af70311dff79668cba64ce0ceba90a036b8135ca782320de46c6f8d78426f9"
+      "evidence_sha256": "34346585c0860bd5deda5aa764e03ed71deb92fa8f06ec9e6cd7c68b5846e690"
     },
     {
       "model_id": "boundary_diagnostic_f8503e51a2cb8485",
@@ -42,7 +42,7 @@
       "meaning": "diagnostic: all spatial/probe queries; q-major/Z-major/H-minor basis.",
       "uses": 1,
       "evidence_artifact": "data/boundary_gaze.json",
-      "evidence_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e"
+      "evidence_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48"
     },
     {
       "model_id": "boundary_diagnostic_restricted_c9cc422f3b149d84",
@@ -63,7 +63,7 @@
       "meaning": "diagnostic: full query law with excluded-H support; q-major/Z-major/H-minor.",
       "uses": 1,
       "evidence_artifact": "data/boundary_gaze.json",
-      "evidence_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e"
+      "evidence_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48"
     },
     {
       "model_id": "boundary_label_only_cbbb7fb13c21bf01",
@@ -84,7 +84,7 @@
       "meaning": "label_only: all spatial/probe queries; q-major/Z-major/H-minor basis.",
       "uses": 1,
       "evidence_artifact": "data/boundary_gaze.json",
-      "evidence_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e"
+      "evidence_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48"
     },
     {
       "model_id": "boundary_label_only_restricted_e07f92eecf66b427",
@@ -105,7 +105,7 @@
       "meaning": "label_only: full query law with excluded-H support; q-major/Z-major/H-minor.",
       "uses": 1,
       "evidence_artifact": "data/boundary_gaze.json",
-      "evidence_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e"
+      "evidence_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48"
     },
     {
       "model_id": "optimism_poor_2f9fc0b093064cd3",
@@ -222,7 +222,7 @@
       "meaning": "News A for poor mode. Trial priors enter from the assessment design.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "optimism_well_bb201b521bc166b4",
@@ -339,7 +339,7 @@
       "meaning": "News A for well mode. Trial priors enter from the assessment design.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "practice_process_0cd69c4ef119605b",
@@ -356,7 +356,7 @@
       "meaning": "Exogenous stationary Bernoulli schedule; known stage, absorbing last stage.",
       "uses": 1,
       "evidence_artifact": "data/emptiness_practice.json",
-      "evidence_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0"
+      "evidence_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74"
     },
     {
       "model_id": "practice_process_41508c8466d32151",
@@ -373,7 +373,7 @@
       "meaning": "Exogenous reversal Bernoulli schedule; known stage, absorbing last stage.",
       "uses": 1,
       "evidence_artifact": "data/emptiness_practice.json",
-      "evidence_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0"
+      "evidence_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74"
     },
     {
       "model_id": "practice_restricted_e529d768e246b008",
@@ -390,7 +390,7 @@
       "meaning": "Finite deployment A with restricted D admitted by Realizing Emptiness.",
       "uses": 6,
       "evidence_artifact": "data/emptiness_practice.json",
-      "evidence_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0"
+      "evidence_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74"
     },
     {
       "model_id": "recall_world_189b239810b732bf",
@@ -507,7 +507,7 @@
       "meaning": "IID exogenous states: every B column equals D. Paired conditions share A.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "recall_world_37dd7b195ef8e401",
@@ -624,7 +624,7 @@
       "meaning": "IID exogenous states: every B column equals D. Paired conditions share A.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "recall_world_578c1c4dcfb36f10",
@@ -741,7 +741,7 @@
       "meaning": "IID exogenous states: every B column equals D. Paired conditions share A.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "recall_world_89075b452438b95a",
@@ -858,7 +858,7 @@
       "meaning": "IID exogenous states: every B column equals D. Paired conditions share A.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "recall_world_b5096fee2b252025",
@@ -975,7 +975,7 @@
       "meaning": "IID exogenous states: every B column equals D. Paired conditions share A.",
       "uses": 26,
       "evidence_artifact": "data/study.json",
-      "evidence_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591"
+      "evidence_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499"
     },
     {
       "model_id": "scene_open_03467d822b963689",
@@ -996,7 +996,7 @@
       "meaning": "P(o|q,z), q-major/z-minor. Actions set q and preserve the candidate z.",
       "uses": 2,
       "evidence_artifact": "data/gaze.json",
-      "evidence_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d"
+      "evidence_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e"
     },
     {
       "model_id": "scene_restricted_e7523f815e9acc93",
@@ -1017,7 +1017,7 @@
       "meaning": "Same scene A,B with genuinely restricted candidate support in D.",
       "uses": 2,
       "evidence_artifact": "data/gaze.json",
-      "evidence_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d"
+      "evidence_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e"
     },
     {
       "model_id": "transfer_embedding_5f814c4cb6ade764",
@@ -1038,7 +1038,7 @@
       "meaning": "P(learned-state basis|location). This is a transfer embedding, not a world posterior.",
       "uses": 1,
       "evidence_artifact": "data/gaze.json",
-      "evidence_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d"
+      "evidence_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e"
     }
   ]
 }
