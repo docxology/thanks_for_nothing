@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.11.1
+
+- Use Realizing Emptiness 3.0.1 and GNN v5.2.0 on Python 3.12 through 3.14.
+- Preserve the GNN 4.1.0 runtime profile on Python 3.11 under the same Realizing Emptiness release.
+- Verify the selected upstream versions and exact installed commits in new runtime provenance receipts.
+
 ## Public snapshot - 2026-10-22
 
 - Publish version 0.11.0 as one parentless code snapshot with a combined

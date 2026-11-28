@@ -6,7 +6,7 @@
       "recall_precision": 0.25,
       "replicates_per_stratum": 128,
       "optimism_positive_minus_random": -0.00328917677271657,
-      "brier_positive_minus_random": -0.001443352385267535,
+      "brier_positive_minus_random": -0.0014433523852675364,
       "model_sha256": "7a8be20edd8b76e6cea1f044595367037510b8f3e0f2f356a5c68c92b6af8000",
       "pairing_controls_pass": true
     },
@@ -14,7 +14,7 @@
       "prior_concentration": 1.0,
       "recall_precision": 1.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.0029890798967501437,
+      "optimism_positive_minus_random": -0.0029890798967501433,
       "brier_positive_minus_random": -0.0020573171612564265,
       "model_sha256": "3e50577f2869097d44e820ae7c86706fdbbedd5090157f862f6bb45c634440de",
       "pairing_controls_pass": true
@@ -32,7 +32,7 @@
       "prior_concentration": 1.0,
       "recall_precision": 16.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.002220774704823238,
+      "optimism_positive_minus_random": -0.0022207747048232384,
       "brier_positive_minus_random": -0.0026276772507404325,
       "model_sha256": "9e41a2c077848dae1efdee67a9fd3f06380142177a5128d101b93e8cd2f6ec0d",
       "pairing_controls_pass": true
@@ -41,7 +41,7 @@
       "prior_concentration": 1.0,
       "recall_precision": 64.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.002226189196054633,
+      "optimism_positive_minus_random": -0.002226189196054632,
       "brier_positive_minus_random": -0.002688076580970213,
       "model_sha256": "d1bab62e93c4cc96949aebbd6ce42378fa4e974857447e3fc9823963af77bfe4",
       "pairing_controls_pass": true
@@ -59,7 +59,7 @@
       "prior_concentration": 2.0,
       "recall_precision": 1.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.002979280168899851,
+      "optimism_positive_minus_random": -0.0029792801688998507,
       "brier_positive_minus_random": -0.0020119232539771528,
       "model_sha256": "edae9391a2577919ff14adae69aa0f7a33404effac542dbbfe7d943a5de91ea7",
       "pairing_controls_pass": true
@@ -77,7 +77,7 @@
       "prior_concentration": 2.0,
       "recall_precision": 16.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.002220922876026574,
+      "optimism_positive_minus_random": -0.0022209228760265735,
       "brier_positive_minus_random": -0.002672583607554986,
       "model_sha256": "06e72a6f85a3780fe01a91be18e61b4209b46699d7ef0bee2fcd34cc5c1b8445",
       "pairing_controls_pass": true
@@ -140,8 +140,8 @@
       "prior_concentration": 32.0,
       "recall_precision": 0.25,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.0027869801997423135,
-      "brier_positive_minus_random": -0.0015058838288258658,
+      "optimism_positive_minus_random": -0.002786980199742314,
+      "brier_positive_minus_random": -0.0015058838288258664,
       "model_sha256": "5c48c332665c8df152bed3869c0263394666cb291aa4c7878a863f52f7abfda9",
       "pairing_controls_pass": true
     },
@@ -158,7 +158,7 @@
       "prior_concentration": 32.0,
       "recall_precision": 4.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.001978290277177403,
+      "optimism_positive_minus_random": -0.0019782902771774036,
       "brier_positive_minus_random": -0.0017183754474095815,
       "model_sha256": "618a5579cb26a9470141d9f1fe96fb48d8d9b24b59895ce2f0448a7fdc619c12",
       "pairing_controls_pass": true
@@ -167,7 +167,7 @@
       "prior_concentration": 32.0,
       "recall_precision": 16.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.0019218343291086814,
+      "optimism_positive_minus_random": -0.0019218343291086816,
       "brier_positive_minus_random": -0.002306683232602548,
       "model_sha256": "696efeda6c16d447130011e7aa91bae9a2828dcd349d22abbfa0e89a89ad050b",
       "pairing_controls_pass": true
@@ -176,7 +176,7 @@
       "prior_concentration": 32.0,
       "recall_precision": 64.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.001921023171166937,
+      "optimism_positive_minus_random": -0.0019210231711669367,
       "brier_positive_minus_random": -0.0023819045052704295,
       "model_sha256": "2fd45852e985908f4e2f7e29db314b0e4a175ef5f9f45805e79d3bea2aaf9b47",
       "pairing_controls_pass": true
@@ -185,8 +185,8 @@
       "prior_concentration": 128.0,
       "recall_precision": 0.25,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.002014872178987373,
-      "brier_positive_minus_random": -0.00116980473784329,
+      "optimism_positive_minus_random": -0.0020148721789873736,
+      "brier_positive_minus_random": -0.0011698047378432893,
       "model_sha256": "09cf741a9f9e74b5d89ccbfeb89abe53f37211d5efc1ae8ee297b3f462592181",
       "pairing_controls_pass": true
     },
@@ -212,7 +212,7 @@
       "prior_concentration": 128.0,
       "recall_precision": 16.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.0012849125847334995,
+      "optimism_positive_minus_random": -0.0012849125847334993,
       "brier_positive_minus_random": -0.0015092418156382337,
       "model_sha256": "33b226bcfbdab0de9fe5f993e1235a1b736c8ed4390c16bbae18d85568b23c6b",
       "pairing_controls_pass": true
@@ -221,7 +221,7 @@
       "prior_concentration": 128.0,
       "recall_precision": 64.0,
       "replicates_per_stratum": 128,
-      "optimism_positive_minus_random": -0.001283150152246057,
+      "optimism_positive_minus_random": -0.0012831501522460567,
       "brier_positive_minus_random": -0.0016107379222421853,
       "model_sha256": "263ee6e1ea81b26b4596d7f5ed4e265bf5612316cc18233eb6126401fa72d215",
       "pairing_controls_pass": true
