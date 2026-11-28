@@ -1,0 +1,95 @@
+{
+  "consumed_manuscript": [
+    {
+      "rendered_path": "output/manuscript/00_frontmatter.md",
+      "rendered_sha256": "24d536fe434647593b1563970ff27bcd954ff783d269bd689271346293c7bfca",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/01_abstract.md",
+      "rendered_sha256": "79a54ea68e5ead60d21cc3c586b86f2ca48ee84f4f3dace05064b027c83585e5",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/02_introduction.md",
+      "rendered_sha256": "adeb5bf053550f2e10211b0aed254aeec5434e8a5b7c4de8fbec0ceee227787c",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/03_methods.md",
+      "rendered_sha256": "b9b79d0e722441545862d29bae85f73f69a14f252f696968b6c2cf722a70a4b1",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/04_results.md",
+      "rendered_sha256": "096c48dac6a5678233c9a2682f38a6f2011bd658256eb47111b219df14ea5474",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/05_discussion.md",
+      "rendered_sha256": "55680d4d52e7d4a210bf7950995ad7f94fcf62d328277c460811d87c1271bd41",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/S01_supplement.md",
+      "rendered_sha256": "42646c93b4f8e9e092f8644d85cbcef00f602217f6b65bd71485a73ced726c31",
+      "source_path": null,
+      "source_sha256": null
+    },
+    {
+      "rendered_path": "output/manuscript/99_references.md",
+      "rendered_sha256": "7e71a375069235500e08ef6e44a44fbcbe49cf8606fac7f71a99b55bd92dcef6",
+      "source_path": null,
+      "source_sha256": null
+    }
+  ],
+  "evidence_files": {
+    "artifact_manifest": {
+      "path": "output/reports/artifact_manifest.json",
+      "sha256": "e1b1a718fe0a10b7ac52d0d39e5ce697c13d0d05c04d50f8bac44bfb8e1f08d6",
+      "size_bytes": 35095
+    },
+    "combined_manuscript": {
+      "path": "output/web/_combined_manuscript.md",
+      "sha256": "16c1901414cb8fa9b8e82dbec5aa0d47b7afa9501647aadac211191f7204a532",
+      "size_bytes": 285161
+    },
+    "composition_manifest": {
+      "path": "output/reports/manuscript_composition.json",
+      "sha256": "34bb28d21cd83892a92f3f3df090336540de6c1cb2c9c3e50edf3531333a6f1d",
+      "size_bytes": 2125
+    },
+    "validation_report": {
+      "path": "output/reports/validation_report.json",
+      "sha256": "1480efb23c3cb5995259ab61f2b596fe717a65862fffe261d6ec39e43fab59a0",
+      "size_bytes": 10475
+    }
+  },
+  "evidence_mode": "validated-co-snapshot-fingerprint-bridge",
+  "fingerprints": {
+    "config": {
+      "file_count": 16,
+      "sha256": "9a1c70c577e28f2321c1721a5cfe5180af1b4717734fd377b94efa885df8af38"
+    },
+    "output": {
+      "file_count": 117,
+      "sha256": "eb170ce8a0dce37f66527c9d6dbe985beb7327eb6ebc3a9e286e77fbf75dd330"
+    },
+    "source": {
+      "file_count": 199,
+      "sha256": "4fe8a9321a9c2339c122e2d19e66b0c57f55caab6f26d692172a4a139e1f3985"
+    },
+    "stage": {
+      "file_count": 1650,
+      "sha256": "2e22fab62669520517a9bf112b9dc5bc1d801787aebf51c9bcf4135813fb2feb"
+    }
+  },
+  "project": "working/thanks_for_nothing",
+  "schema_version": "template-rendered-provenance-v2"
+}

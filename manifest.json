@@ -1,0 +1,102 @@
+{
+  "version": "0.11.1",
+  "repo": "docxology/thanks_for_nothing",
+  "release_tag": "v0.11.1",
+  "accepted_git_commit": "683fdce6a5250dd1ec4b049fcbb03cd260f65b0f",
+  "reviewed_git_candidate": "c7ee51768c88f2305243c1cf432217c699a27ebc",
+  "reviewed_git_tree": "7dc667ce5c1617ea1d987fd5174b73780ed219d0",
+  "tag_object": "26ebde25ddbf22cc499cab7340d7dcce68ca3002",
+  "pull_request": "https://github.com/docxology/thanks_for_nothing/pull/23",
+  "assets": {
+    "publication-evidence.zip": {
+      "sha256": "eece1fa9fc449b2c5f6d9938a81b359f2d6583b527b93634ca9fc0e48d3c7ce7",
+      "bytes": 87417
+    },
+    "template-rendered-provenance.json": {
+      "sha256": "82cebc42f7f671a28f2e560cb2758f8a2bd7383b5aad1ea4e340eec82481a4f4",
+      "bytes": 3343
+    },
+    "template-validation.json": {
+      "sha256": "1480efb23c3cb5995259ab61f2b596fe717a65862fffe261d6ec39e43fab59a0",
+      "bytes": 10475
+    },
+    "thanks-for-nothing-v0.11.1-manuscript.pdf": {
+      "sha256": "0e859916e9ec74ada278988e26939264c43ac1e6bd5d5085b3dd4dd3050ab2d0",
+      "bytes": 19287919
+    },
+    "thanks-for-nothing-v0.11.1-template-html.zip": {
+      "sha256": "299bd235332cf40cfddb2c64637ee2dd138552581a0684a0bbcb96476c43e4ef",
+      "bytes": 25017116
+    },
+    "thanks-for-nothing-v0.11.1-template-reader.pdf": {
+      "sha256": "0a80b89360a1839ef8fc6cbc22e98f4c769b299cd0263eaa764aa52520c04bf3",
+      "bytes": 20419041
+    },
+    "thanks_for_nothing-0.11.1-py3-none-any.whl": {
+      "sha256": "bfd6de83478dd47a2e443c3b8d07a523da98c3f25206fb14dea31d8661ea046c",
+      "bytes": 14380952
+    },
+    "thanks_for_nothing-0.11.1.tar.gz": {
+      "sha256": "2538dd4facb11cfd6ed9807fc4d478d7c6cc5ac05d62c094f61ae146c221a435",
+      "bytes": 35899532
+    },
+    "validation.json": {
+      "sha256": "12ae0552ef153569df14ee97bffdc339a82d5b48c1722a644829e2278a14779c",
+      "bytes": 5936
+    }
+  },
+  "source_archive": {
+    "url": "https://codeload.github.com/docxology/thanks_for_nothing/tar.gz/683fdce6a5250dd1ec4b049fcbb03cd260f65b0f",
+    "source_commit": "683fdce6a5250dd1ec4b049fcbb03cd260f65b0f",
+    "verified_tree": "7dc667ce5c1617ea1d987fd5174b73780ed219d0",
+    "verified_blob_count": 580,
+    "observed_transport_sha256": "ed56dba0278fb5d93013f022b940e492c456feeb99aca51ce7fb32c85e87d45c",
+    "observed_transport_bytes": 156751381
+  },
+  "scientific_source_tree_sha256": "10deceabd72e374079a327049c72e623cb6c780dfe870269c3e96055cae3f671",
+  "original_manuscript_archive_doi": "10.5281/zenodo.23402517",
+  "exact_dependencies": {
+    "GNN": "4a7cccce6d4d7cb483f00323ec5cdd79300f3464",
+    "Realizing Emptiness": "b60bc5ab222fa27b4e4e3500bca4d8a29cb1966d",
+    "GNN on Python 3.11": "46459949944e3217f8a6a804d4ff8c52829ef275",
+    "Template": "87704feae0a4490ef7dad9c931d268e8c30273c2"
+  },
+  "gates": {
+    "native_count": 34,
+    "template": {
+      "all_passed": true,
+      "failed": 0,
+      "figure_issues_count": 0,
+      "passed": 9,
+      "total_checks": 9
+    },
+    "pytest": {
+      "3.11": {
+        "total_passed": 600,
+        "source_scope_passed": 584,
+        "retained_outputs_passed": 16,
+        "line_and_branch_coverage_percent": 96.10873616135044,
+        "branches": 1468,
+        "artifact_sha256": {
+          "portable-all-test-nodeids-3.11.log": "5980dc0459f18deebed29b91d79e2dd3867989d909d4a752ecbe662c63f4146d",
+          "portable-suite-3.11-without-retained-outputs.log": "836396f9c946b3f43dade3e1d648c9afa973ef38c929758d4eb8e88e182e36c7",
+          "portable-suite-3.11-retained-and-aggregate-coverage.log": "ead76816874388ed05d67b245541fa0e0d866d59f3d6655d248bd31e510eba34",
+          "portable-aggregate-coverage-3.11.json": "f4c8903336b369a827c1a172b2446d8d55540f0e0a0c5185f7b25a7c5fb679c7"
+        }
+      },
+      "3.14": {
+        "total_passed": 600,
+        "source_scope_passed": 584,
+        "retained_outputs_passed": 16,
+        "line_and_branch_coverage_percent": 95.69122466318728,
+        "branches": 1468,
+        "artifact_sha256": {
+          "portable-all-test-nodeids-3.14.log": "2fab934a3524b24568b9a8249b047a97d51d8938b9f44da3880803f790ba1655",
+          "portable-suite-3.14-without-retained-outputs.log": "57cc80443c1d3132d324cc1c0b6e110455236a1638098a77b02c670bf2e084ba",
+          "portable-suite-3.14-retained-and-aggregate-coverage.log": "9b8c86c753243e5cb53dc6b6fa7e1f819547da470d3777a3b481491c86dd9010",
+          "portable-aggregate-coverage-3.14.json": "6ff03e495c7aab7d0870ea008a2bc78ab9227b1036c874ec390fedfebd385e12"
+        }
+      }
+    }
+  }
+}
