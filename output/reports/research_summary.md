@@ -142,10 +142,10 @@ Selectors distinguish independent replicates, repeated windows, episodes and dec
 | POINTWISE_UPPER | 0.975 | data/statistical_calibration.json | 1 - alpha / 2 |
 | EXACT_RETAINED_MASS | 0.666667 | data/exact_decision.json | /restricted_prior_mass |
 | DISPLAY_SCALE | 1000 | data/statistics.json | display convention; estimates remain in native units |
-| GNN_VERSION | 4.1.0 | data/provenance.json | dependencies[distribution=generalized-notation-notation].version |
-| GNN_COMMIT | 46459949944e3217f8a6a804d4ff8c52829ef275 | data/provenance.json | dependencies[distribution=generalized-notation-notation].commit |
-| RE_VERSION | 3.0.0 | data/provenance.json | dependencies[distribution=realizing-emptiness].version |
-| RE_COMMIT | bd91fa1c230551180ed741d1951840e3628da35d | data/provenance.json | dependencies[distribution=realizing-emptiness].commit |
+| GNN_VERSION | 5.2.0 | data/provenance.json | dependencies[distribution=generalized-notation-notation].version |
+| GNN_COMMIT | 4a7cccce6d4d7cb483f00323ec5cdd79300f3464 | data/provenance.json | dependencies[distribution=generalized-notation-notation].commit |
+| RE_VERSION | 3.0.1 | data/provenance.json | dependencies[distribution=realizing-emptiness].version |
+| RE_COMMIT | b60bc5ab222fa27b4e4e3500bca4d8a29cb1966d | data/provenance.json | dependencies[distribution=realizing-emptiness].commit |
 | PRACTICE_REVERSAL_SCHEDULE | 0.85 for 4 windows; 0.15 for 4 windows; 0.85 for 4 windows | data/emptiness_practice.json | /design/contexts[-1]/probabilities; run-length encoding |
 | PRACTICE_STATIONARY_PROBABILITY | 0.85 | data/emptiness_practice.json | /design/contexts/0/probabilities/0 |
 | BOUNDARY_MIDDLE_RELIABILITY | 0.8 | data/boundary_gaze.json | /design/probe_reliabilities[middle] |

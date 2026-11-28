@@ -4,15 +4,16 @@ build-backend = "hatchling.build"
 
 [project]
 name = "thanks-for-nothing"
-version = "0.11.0"
+version = "0.11.1"
 description = "Source-grounded computational experiments on gratitude, absence and non-reification."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.15"
 license = "MIT"
 authors = [{name = "Daniel Ari Friedman", email = "daniel@activeinference.institute"}]
 dependencies = [
-  "generalized-notation-notation @ git+https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation.git@46459949944e3217f8a6a804d4ff8c52829ef275",
-  "realizing-emptiness @ git+https://github.com/docxology/realizing_emptiness.git@bd91fa1c230551180ed741d1951840e3628da35d",
+  "generalized-notation-notation @ git+https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation.git@46459949944e3217f8a6a804d4ff8c52829ef275 ; python_version < '3.12'",
+  "generalized-notation-notation @ git+https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation.git@4a7cccce6d4d7cb483f00323ec5cdd79300f3464 ; python_version >= '3.12'",
+  "realizing-emptiness @ git+https://github.com/docxology/realizing_emptiness.git@b60bc5ab222fa27b4e4e3500bca4d8a29cb1966d",
   "numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7", "pydantic>=2.10",
   "jsonschema>=4.22", "nbformat>=5.10", "nbclient>=0.10", "ipykernel>=6.29", "pillow>=10",
   "typer>=0.15", "rich>=13.9", "pyyaml>=6.0", "typing-extensions>=4.12", "nbconvert>=7.16",

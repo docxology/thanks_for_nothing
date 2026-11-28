@@ -67,11 +67,11 @@
     },
     {
       "path": "docs/manuscript/README.md",
-      "sha256": "05c61e24b6877e00b13b2e3ae0dee9fcf9f783f18a5d8641bcd0f1dec28b64a4"
+      "sha256": "8f082c00e71dce4b850a5d2c694c3e3128194b33b5df79596cbe996b180901f2"
     },
     {
       "path": "docs/manuscript/manuscript.md",
-      "sha256": "cb203d4ee12fb522bae21d79694e743e094a5dbb8e1e7e532c215b67b4a7fac6"
+      "sha256": "b7c8127ad7b846e88e6029ef7b8fb9983c40b17ce625a7e238d6e5b35ba817f8"
     },
     {
       "path": "docs/manuscript/preamble.md",
@@ -107,7 +107,7 @@
     },
     {
       "path": "docs/publication-handoff.md",
-      "sha256": "0a4844e71d3002f29228a1759857e23fb91c276becea13fc8f1c1c4c87c6f6b3"
+      "sha256": "cfca6876a76f81bdda6d1b75e27f48f718c9535d0f496dc80e33476fec60c3fa"
     },
     {
       "path": "docs/publication-license-audit-20261020.md",
@@ -195,14 +195,14 @@
     },
     {
       "path": "README.md",
-      "sha256": "32141274430078f2e4e7e2a57d83184112cd5de70b9298be6f9d58499f986970"
+      "sha256": "b66fb129bcccc09315cc13f671ea0e9cb9a34cfd83a6f53f7454349f6fd4f80e"
     },
     {
       "path": "AGENTS.md",
       "sha256": "827fb4ec833fba3d14aaf1e62e84a7cdd17f3f1d2cbbb574966088af65e898ba"
     }
   ],
-  "local_links": 485,
+  "local_links": 487,
   "issues": [],
   "excluded_products": [],
   "all_pass": true

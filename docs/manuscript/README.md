@@ -7,11 +7,12 @@ question to its methods and complete evidence. The package's
 [metadata](metadata.yaml), filters, templates, and cover provenance remain the
 authority for the original production format. [Manuscript production](../manuscript-production.md)
 
-## Render the retained edition
+## Render the reproduction edition
 
 The published [combined archive](https://doi.org/10.5281/zenodo.23402517)
-holds the original paper and code. The pinned reader build uses its retained
-composition, compiled figures, graphical abstracts, and model card.
+holds the original paper and v0.11.0 code. The pinned reader build uses this
+checkout’s retained reproduction composition, compiled figures, graphical
+abstracts, and model card from its native publication receipt.
 The staging script verifies the composed Markdown, authoring inputs, and
 figure hashes against the native publication receipt. It adapts paths and
 cross-reference syntax, then lays out the body and supplement as numbered

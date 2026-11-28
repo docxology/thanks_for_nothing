@@ -2,6 +2,7 @@
 import hashlib
 import json
 import shutil
+import sys
 from dataclasses import replace
 from pathlib import Path
 
@@ -27,7 +28,11 @@ def test_actual_sources_and_executing_distributions_admit(source_copy):
     assert len(report.sources) == 4
     assert len(report.dependencies) == 2
     assert all(report.controls.values())
-    assert {row.version for row in report.dependencies} == {"3.0.0", "4.1.0"}
+    gnn_version = "4.1.0" if sys.version_info < (3, 12) else "5.2.0"
+    assert {row.distribution: row.version for row in report.dependencies} == {
+        "generalized-notation-notation": gnn_version,
+        "realizing-emptiness": "3.0.1",
+    }
 
 
 def test_replacing_source_and_manifest_together_cannot_forge_original(source_copy):

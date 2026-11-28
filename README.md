@@ -9,9 +9,11 @@ tests an explicitly new appreciation–inquiry proposal.
 
 Original code is [MIT](LICENSE); the paper and original figures are
 [CC BY 4.0](LICENSE-PAPER.md). Third-party rights remain separate.
-The manuscript and single-commit code snapshot are archived together at
-[doi:10.5281/zenodo.23402517](https://doi.org/10.5281/zenodo.23402517). Code release:
-[v0.11.0](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0).
+The original manuscript and [v0.11.0 code snapshot](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0)
+are archived together at [doi:10.5281/zenodo.23402517](https://doi.org/10.5281/zenodo.23402517).
+The [v0.11.1 software release](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.1)
+uses Realizing Emptiness 3.0.1 and GNN v5.2.0 on Python 3.12 through 3.14.
+Python 3.11 retains the GNN 4.1.0 runtime profile.
 The archive description reproduces the paper abstract. See the
 [release guide](docs/publication-handoff.md) for contents, citation and verification.
 
@@ -65,6 +67,11 @@ they are excluded from this public snapshot because no redistribution license wa
 identities. [Scholarship](data/scholarship/sources.json) records access scope and
 evidence ceilings; the [bibliography](docs/manuscript/references.bib) identifies
 the inspected editions.
+
+The scholarship catalog preserves the original Realizing Emptiness v3.0.0
+technical inspection. The executing-dependency receipt records the v3.0.1 source
+used by this reproduction. [Scholarship catalog](data/scholarship/sources.json) ·
+[Runtime receipt](output/data/provenance.json)
 
 [Packaged GNN models](src/thanks_for_nothing/models) own the numerical model
 choices. The [source map](output/reports/figure_source_map.json),

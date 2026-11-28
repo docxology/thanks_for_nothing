@@ -12,7 +12,8 @@ their earlier draft-status statements are historical observations.
 - [GitHub repository](https://github.com/docxology/thanks_for_nothing).
 - [Versioned release](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0).
 - [Software citation metadata](../CITATION.cff).
-- [Rendered manuscript](../output/manuscript.pdf).
+- [Original rendered manuscript](https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.0).
+- [Manuscript reproduction from software v0.11.1](../output/manuscript.pdf).
 
 The Zenodo description is the paper's complete two-paragraph abstract, extracted
 from the generated manuscript rather than independently maintained.
