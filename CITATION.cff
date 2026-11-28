@@ -6,8 +6,8 @@ authors:
   - family-names: Friedman
     given-names: Daniel Ari
     orcid: "https://orcid.org/0000-0001-6232-9096"
-version: 0.11.0
-date-released: "2026-10-22"
+version: 0.11.1
+date-released: "2026-11-28"
 repository-code: "https://github.com/docxology/thanks_for_nothing"
 license: MIT
 abstract: >-
@@ -34,4 +34,4 @@ references:
         given-names: Daniel Ari
     doi: "10.5281/zenodo.23402517"
     url: "https://doi.org/10.5281/zenodo.23402517"
-    notes: "Combined manuscript and code archive; paper CC BY 4.0, original code MIT. Not a software-only DOI."
+    notes: "Original manuscript and v0.11.0 software archive. Paper CC BY 4.0, original code MIT."

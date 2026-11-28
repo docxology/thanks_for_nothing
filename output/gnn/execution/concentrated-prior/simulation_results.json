@@ -2,7 +2,7 @@
   "schema_version": "pymdp_simulation_v1",
   "success": true,
   "framework": "PyMDP",
-  "pymdp_version": "1.0.4",
+  "pymdp_version": "1.0.5",
   "vfe_unavailable_timesteps": [],
   "backend": "jax",
   "model_name": "attention_positive",
@@ -70,11 +70,11 @@
         7.401493536511876e-16,
         7.401493536511876e-16,
         7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16
       ],
       [
         1.0,
@@ -471,11 +471,11 @@
         7.401493536511876e-16,
         7.401493536511876e-16,
         7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16,
-        7.401493536511876e-16
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16,
+        7.401493007116284e-16
       ],
       [
         1.0,
@@ -889,11 +889,11 @@
       7.401493536511876e-16,
       7.401493536511876e-16,
       7.401493536511876e-16,
-      7.401493536511876e-16,
-      7.401493536511876e-16,
-      7.401493536511876e-16,
-      7.401493536511876e-16,
-      7.401493536511876e-16
+      7.401493007116284e-16,
+      7.401493007116284e-16,
+      7.401493007116284e-16,
+      7.401493007116284e-16,
+      7.401493007116284e-16
     ],
     [
       1.0,
@@ -1104,13 +1104,26 @@
       "derived": false
     }
   },
-  "memory_usage_mb": 303.1875,
-  "peak_memory_mb": 338.765625,
-  "memory_delta_mb": -35.578125,
+  "memory_usage_mb": 524.515625,
+  "peak_memory_mb": 524.515625,
+  "memory_delta_mb": 7.06640625,
   "runtime_metadata": {
-    "output_dir": "/Volumes/GitVault/Local/tmp/tfn-release-20261022/canonical/gnn/execution/concentrated-prior",
+    "output_dir": "/dev/shm/gnn-adjacent.pPoksq/thanks_for_nothing/output/gnn/execution/concentrated-prior",
     "random_seed": 73,
-    "schema_version": "pymdp_simulation_v1"
+    "schema_version": "pymdp_simulation_v1",
+    "native_agent": {
+      "schema_version": "pymdp_native_agent_v1",
+      "agent": "pymdp.agent.Agent",
+      "dtype": "float32",
+      "devices": [
+        "cpu:0"
+      ],
+      "platforms": [
+        "cpu"
+      ],
+      "batch_size": 1,
+      "policy_horizon": 1
+    }
   },
   "metrics": {
     "expected_free_energy": [

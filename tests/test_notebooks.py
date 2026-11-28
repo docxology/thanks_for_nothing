@@ -14,8 +14,8 @@ from thanks_for_nothing.gaze_design import load_gaze_task
 from thanks_for_nothing.notebooks import execute_notebook
 
 
-def _source(root, code):
-    path = root / "notebooks/gratitude_absence.ipynb"
+def _source(root, code, *, name="gratitude_absence"):
+    path = root / f"notebooks/{name}.ipynb"
     path.parent.mkdir(parents=True)
     cells = [{"cell_type": "markdown", "id": "intro", "metadata": {}, "source": ["# Test"]}]
     if code is not None:
@@ -44,6 +44,27 @@ def test_actual_notebook_executes_current_interpreter_and_exports_html(tmp_path)
     assert html.startswith("<!doctype html>")
     assert "<script" not in html
     assert (output / "notebook/gratitude_absence.execution.log").stat().st_size > 40
+
+
+@pytest.mark.parametrize("checkout_parent", ["portable", "GitVault"])
+def test_boundary_notebook_checks_author_storage_only_for_named_checkout(tmp_path, checkout_parent):
+    source = Path(__file__).resolve().parents[1] / "notebooks/boundary_gaze.ipynb"
+    authored = json.loads(source.read_text())
+    first_cell = next(cell for cell in authored["cells"] if cell["cell_type"] == "code")
+    root = tmp_path / checkout_parent / "checkout"
+    output = root / "output"
+    (output / "specifications").mkdir(parents=True)
+    _source(root, "".join(first_cell["source"]), name="boundary_gaze")
+
+    if checkout_parent == "GitVault":
+        with pytest.raises(ContractError, match="Notebook execution failed"):
+            execute_notebook(root, output, name="boundary_gaze")
+        assert "AssertionError" in (output / "notebook/boundary_gaze.execution.log").read_text()
+    else:
+        receipt = execute_notebook(root, output, name="boundary_gaze")
+        assert receipt.code_cells == receipt.executed_cells == 1
+        assert receipt.error_outputs == 0
+        assert receipt.kernel_bound_to_current_interpreter
 
 
 def test_actual_failing_cell_records_output_and_rejects(tmp_path):

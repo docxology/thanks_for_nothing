@@ -1,6 +1,6 @@
 {
   "schema": "thanks_for_nothing.gaze_uncertainty.v1",
-  "gaze_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+  "gaze_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
   "design": {
     "seed": 91074,
     "draws": 16383,
@@ -13,9 +13,9 @@
   "region": {
     "confidence": 0.95,
     "draws": 16383,
-    "critical_value": 3.2098560511812204,
+    "critical_value": 3.209856051181219,
     "critical_mc_low": 3.1826913452776404,
-    "critical_mc_high": 3.247739233979412,
+    "critical_mc_high": 3.2477392339794133,
     "monte_carlo_confidence": 0.99,
     "blocks": [
       [
@@ -37,16 +37,16 @@
     "intervals": [
       {
         "key": "transfer/likelihood/positive_recall/no_recall/positive_policy_change",
-        "mean": 0.03849184834846135,
-        "standard_error": 0.00009302176548370944,
-        "low": 0.038193261871631905,
-        "high": 0.0387904348252908,
+        "mean": 0.038491848348461345,
+        "standard_error": 0.00009302176548370942,
+        "low": 0.0381932618716319,
+        "high": 0.03879043482529079,
         "status": "estimated"
       },
       {
         "key": "transfer/likelihood/positive_recall/no_recall/balanced_loss_change",
         "mean": 0.0023617837766788732,
-        "standard_error": 0.00009543759086444908,
+        "standard_error": 0.00009543759086444907,
         "low": 0.0020554428481324638,
         "high": 0.0026681247052252827,
         "status": "estimated"
@@ -101,34 +101,34 @@
       },
       {
         "key": "transfer/posterior_readout/positive_recall/no_recall/positive_policy_change",
-        "mean": -0.004677197701491943,
-        "standard_error": 8.499511099768783e-6,
-        "low": -0.004704479908627618,
-        "high": -0.004649915494356268,
+        "mean": -0.004677197701491944,
+        "standard_error": 8.499511099768784e-6,
+        "low": -0.004704479908627619,
+        "high": -0.004649915494356269,
         "status": "estimated"
       },
       {
         "key": "transfer/posterior_readout/positive_recall/no_recall/balanced_loss_change",
-        "mean": 0.00009558916127318244,
+        "mean": 0.00009558916127318258,
         "standard_error": 2.0808345170814894e-6,
-        "low": 0.00008890998200702166,
-        "high": 0.00010226834053934322,
+        "low": 0.00008890998200702181,
+        "high": 0.00010226834053934334,
         "status": "estimated"
       },
       {
         "key": "transfer/posterior_readout/matched_random_recall/no_recall/positive_policy_change",
-        "mean": -0.00005057197532850632,
-        "standard_error": 0.000013990756773258505,
-        "low": -0.00009548029061775477,
-        "high": -5.663660039257865e-6,
+        "mean": -0.00005057197532850593,
+        "standard_error": 0.00001399075677325851,
+        "low": -0.00009548029061775439,
+        "high": -5.663660039257472e-6,
         "status": "estimated"
       },
       {
         "key": "transfer/posterior_readout/matched_random_recall/no_recall/balanced_loss_change",
-        "mean": 0.00002550553366263773,
-        "standard_error": 6.447298469058795e-7,
-        "low": 0.00002343604366216975,
-        "high": 0.000027575023663105708,
+        "mean": 0.00002550553366263775,
+        "standard_error": 6.44729846905878e-7,
+        "low": 0.000023436043662169777,
+        "high": 0.000027575023663105722,
         "status": "estimated"
       },
       {
@@ -149,33 +149,33 @@
       },
       {
         "key": "transfer/posterior_readout/positive_recall/matched_random_recall/positive_policy_change",
-        "mean": -0.004626625726163436,
-        "standard_error": 0.000014622696527982264,
-        "low": -0.004673562477098367,
-        "high": -0.004579688975228506,
+        "mean": -0.004626625726163437,
+        "standard_error": 0.000014622696527982255,
+        "low": -0.004673562477098368,
+        "high": -0.004579688975228507,
         "status": "estimated"
       },
       {
         "key": "transfer/posterior_readout/positive_recall/matched_random_recall/balanced_loss_change",
-        "mean": 0.00007008362761054471,
-        "standard_error": 1.9710929874169453e-6,
-        "low": 0.00006375670285744356,
-        "high": 0.00007641055236364587,
+        "mean": 0.00007008362761054482,
+        "standard_error": 1.971092987416944e-6,
+        "low": 0.00006375670285744368,
+        "high": 0.00007641055236364596,
         "status": "estimated"
       },
       {
         "key": "active/stationary/pragmatic_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": 0.00920240519504582,
-        "standard_error": 0.0003782201449434275,
-        "low": 0.007988372974120521,
-        "high": 0.01041643741597112,
+        "mean": 0.00920240519504584,
+        "standard_error": 0.00037822014494342734,
+        "low": 0.007988372974120542,
+        "high": 0.010416437415971137,
         "status": "estimated"
       },
       {
         "key": "active/stationary/pragmatic_open/pragmatic_restricted/positive_occupancy",
         "mean": -0.03426106770833333,
         "standard_error": 0.0010695200780054992,
-        "low": -0.037694073202579094,
+        "low": -0.03769407320257909,
         "high": -0.030828062214087567,
         "status": "estimated"
       },
@@ -183,56 +183,56 @@
         "key": "active/stationary/pragmatic_open/pragmatic_restricted/mean_movement_cost",
         "mean": 0.0009642397099174497,
         "standard_error": 0.00006038794673978645,
-        "low": 0.0007704030936563368,
-        "high": 0.0011580763261785625,
+        "low": 0.0007704030936563369,
+        "high": 0.0011580763261785623,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": 0.009639499673107213,
-        "standard_error": 0.00041106784342582884,
-        "low": 0.008320031068440802,
-        "high": 0.010958968277773625,
+        "mean": 0.009639499673107232,
+        "standard_error": 0.00041106784342582873,
+        "low": 0.008320031068440823,
+        "high": 0.010958968277773642,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_open/pragmatic_restricted/positive_occupancy",
         "mean": -0.03955078125,
         "standard_error": 0.001183931340374829,
-        "low": -0.04335103042708524,
-        "high": -0.03575053207291476,
+        "low": -0.043351030427085234,
+        "high": -0.035750532072914766,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_open/pragmatic_restricted/mean_movement_cost",
         "mean": 0.0005531968134150054,
         "standard_error": 0.000057302675829763566,
-        "low": 0.000369263472653963,
-        "high": 0.0007371301541760479,
+        "low": 0.00036926347265396305,
+        "high": 0.0007371301541760478,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_restricted/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": 3.3706052953316615e-6,
-        "standard_error": 0.00002025248984175949,
-        "low": -0.00006163697177472624,
-        "high": 0.00006837818236538956,
+        "mean": 3.370605295331515e-6,
+        "standard_error": 0.00002025248984175941,
+        "low": -0.0000616369717747261,
+        "high": 0.00006837818236538914,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_restricted/pragmatic_restricted/positive_occupancy",
         "mean": 0.001424153645833334,
         "standard_error": 0.00014074378610020962,
-        "low": 0.0009723863523534207,
-        "high": 0.001875920939313247,
+        "low": 0.000972386352353421,
+        "high": 0.0018759209393132469,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_restricted/pragmatic_restricted/mean_movement_cost",
         "mean": -0.00017853684787628768,
         "standard_error": 0.0000295080103116125,
-        "low": -0.0002732533133333349,
-        "high": -0.00008382038241924045,
+        "low": -0.00027325331333333486,
+        "high": -0.00008382038241924049,
         "status": "estimated"
       },
       {
@@ -261,10 +261,10 @@
       },
       {
         "key": "active/stationary/uniform_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": 0.008750351664347778,
-        "standard_error": 0.00042133150337511134,
-        "low": 0.0073979381886858965,
-        "high": 0.01010276514000966,
+        "mean": 0.008750351664347792,
+        "standard_error": 0.00042133150337511123,
+        "low": 0.007397938188685911,
+        "high": 0.010102765140009674,
         "status": "estimated"
       },
       {
@@ -285,18 +285,18 @@
       },
       {
         "key": "active/stationary/inquiry_open/pragmatic_open/mean_balanced_log_loss",
-        "mean": 0.0004370944780613936,
+        "mean": 0.0004370944780613935,
         "standard_error": 0.0002414019118946805,
-        "low": -0.0003377709096004625,
-        "high": 0.0012119598657232497,
+        "low": -0.00033777090960046227,
+        "high": 0.0012119598657232492,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_open/pragmatic_open/positive_occupancy",
         "mean": -0.005289713541666668,
         "standard_error": 0.0007141527927908268,
-        "low": -0.007582041205074271,
-        "high": -0.002997385878259064,
+        "low": -0.00758204120507427,
+        "high": -0.0029973858782590653,
         "status": "estimated"
       },
       {
@@ -304,15 +304,15 @@
         "mean": -0.0004110428965024442,
         "standard_error": 0.000053137990864346454,
         "low": -0.000581608198025979,
-        "high": -0.00024047759497890933,
+        "high": -0.00024047759497890938,
         "status": "estimated"
       },
       {
         "key": "active/stationary/inquiry_open/uniform_open/mean_balanced_log_loss",
-        "mean": 0.0008891480087594355,
-        "standard_error": 0.0005313691626389665,
-        "low": -0.0008164705133483491,
-        "high": 0.00259476653086722,
+        "mean": 0.0008891480087594418,
+        "standard_error": 0.0005313691626389666,
+        "low": -0.0008164705133483424,
+        "high": 0.002594766530867226,
         "status": "estimated"
       },
       {
@@ -333,10 +333,10 @@
       },
       {
         "key": "active/reversal/pragmatic_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": -0.11589920173458514,
-        "standard_error": 0.0005262080638036162,
-        "low": -0.11758825387236553,
-        "high": -0.11421014959680474,
+        "mean": -0.11589920173458512,
+        "standard_error": 0.000526208063803616,
+        "low": -0.11758825387236552,
+        "high": -0.11421014959680473,
         "status": "estimated"
       },
       {
@@ -351,16 +351,16 @@
         "key": "active/reversal/pragmatic_open/pragmatic_restricted/mean_movement_cost",
         "mean": -0.0005882493008388988,
         "standard_error": 0.00010961671407186116,
-        "low": -0.0009401031738130641,
-        "high": -0.00023639542786473364,
+        "low": -0.0009401031738130638,
+        "high": -0.0002363954278647338,
         "status": "estimated"
       },
       {
         "key": "active/reversal/inquiry_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": -0.11588395046867539,
-        "standard_error": 0.0005316950489336769,
-        "low": -0.11759061503887824,
-        "high": -0.11417728589847254,
+        "mean": -0.11588395046867536,
+        "standard_error": 0.0005316950489336767,
+        "low": -0.11759061503887822,
+        "high": -0.11417728589847251,
         "status": "estimated"
       },
       {
@@ -376,22 +376,22 @@
         "mean": -0.0011362948727094344,
         "standard_error": 0.00010362409485226617,
         "low": -0.0014689133006191577,
-        "high": -0.0008036764447997111,
+        "high": -0.0008036764447997112,
         "status": "estimated"
       },
       {
         "key": "active/reversal/inquiry_restricted/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": -0.000032995395770058874,
-        "standard_error": 0.000019650306309242812,
-        "low": -0.00009607005038434643,
-        "high": 0.00003007925884422868,
+        "mean": -0.0000329953957700601,
+        "standard_error": 0.00001965030630924285,
+        "low": -0.00009607005038434776,
+        "high": 0.000030079258844227547,
         "status": "estimated"
       },
       {
         "key": "active/reversal/inquiry_restricted/pragmatic_restricted/positive_occupancy",
         "mean": 0.001288519965277778,
         "standard_error": 0.00013397120300100192,
-        "low": 0.0008584916886409843,
+        "low": 0.0008584916886409845,
         "high": 0.0017185482419145716,
         "status": "estimated"
       },
@@ -399,8 +399,8 @@
         "key": "active/reversal/inquiry_restricted/pragmatic_restricted/mean_movement_cost",
         "mean": -0.000149933927077879,
         "standard_error": 0.00002947861096764731,
-        "low": -0.0002445560248727988,
-        "high": -0.00005531182928295918,
+        "low": -0.00024455602487279875,
+        "high": -0.000055311829282959224,
         "status": "estimated"
       },
       {
@@ -429,10 +429,10 @@
       },
       {
         "key": "active/reversal/uniform_open/pragmatic_restricted/mean_balanced_log_loss",
-        "mean": -0.11421517748557451,
-        "standard_error": 0.0005447149377920193,
-        "low": -0.11596363402481502,
-        "high": -0.112466720946334,
+        "mean": -0.1142151774855745,
+        "standard_error": 0.0005447149377920196,
+        "low": -0.11596363402481501,
+        "high": -0.11246672094633399,
         "status": "estimated"
       },
       {
@@ -453,18 +453,18 @@
       },
       {
         "key": "active/reversal/inquiry_open/pragmatic_open/mean_balanced_log_loss",
-        "mean": 0.000015251265909758087,
+        "mean": 0.000015251265909758819,
         "standard_error": 0.00029795952066780454,
-        "low": -0.0009411559045128502,
-        "high": 0.0009716584363323663,
+        "low": -0.0009411559045128491,
+        "high": 0.0009716584363323667,
         "status": "estimated"
       },
       {
         "key": "active/reversal/inquiry_open/pragmatic_open/positive_occupancy",
         "mean": -0.006646050347222223,
         "standard_error": 0.0008348309794517485,
-        "low": -0.009325737618328963,
-        "high": -0.0039663630761154825,
+        "low": -0.009325737618328962,
+        "high": -0.003966363076115484,
         "status": "estimated"
       },
       {
@@ -472,15 +472,15 @@
         "mean": -0.0005480455718705355,
         "standard_error": 0.0000547310227879519,
         "low": -0.0007237242765537801,
-        "high": -0.0003723668671872908,
+        "high": -0.00037236686718729084,
         "status": "estimated"
       },
       {
         "key": "active/reversal/inquiry_open/uniform_open/mean_balanced_log_loss",
-        "mean": -0.0016687729831008752,
+        "mean": -0.00166877298310087,
         "standard_error": 0.0007101211286768893,
-        "low": -0.003948159585056026,
-        "high": 0.0006106136188542759,
+        "low": -0.003948159585056021,
+        "high": 0.0006106136188542802,
         "status": "estimated"
       },
       {
@@ -513,7 +513,7 @@
         "total": 4096,
         "rate": 0.934814453125,
         "low": 0.9268175959713841,
-        "high": 0.9421839899768099,
+        "high": 0.94218398997681,
         "monte_carlo_se": 0.0038570777371365298,
         "confidence": 0.95
       },
@@ -521,8 +521,8 @@
         "count": 3006,
         "total": 4096,
         "rate": 0.73388671875,
-        "low": 0.7200672743416134,
-        "high": 0.7473718064246455,
+        "low": 0.7200672743416177,
+        "high": 0.7473718064246457,
         "monte_carlo_se": 0.006905065700075063,
         "confidence": 0.95
       },
@@ -546,7 +546,7 @@
         "total": 4096,
         "rate": 0.935546875,
         "low": 0.927589057716477,
-        "high": 0.9428762471395721,
+        "high": 0.9428762471394319,
         "monte_carlo_se": 0.003836849741252173,
         "confidence": 0.95
       },
@@ -554,8 +554,8 @@
         "count": 3506,
         "total": 4096,
         "rate": 0.85595703125,
-        "low": 0.8448280135476828,
-        "high": 0.8665756465781562,
+        "low": 0.8448280135479683,
+        "high": 0.8665756465781436,
         "monte_carlo_se": 0.005486457757650738,
         "confidence": 0.95
       },
@@ -578,8 +578,8 @@
         "count": 3833,
         "total": 4096,
         "rate": 0.935791015625,
-        "low": 0.927846272767846,
-        "high": 0.9431069380748951,
+        "low": 0.9278462727678459,
+        "high": 0.9431069380748236,
         "monte_carlo_se": 0.0038300757370444815,
         "confidence": 0.95
       },
@@ -587,8 +587,8 @@
         "count": 2998,
         "total": 4096,
         "rate": 0.73193359375,
-        "low": 0.7180840833762591,
-        "high": 0.7454515485222187,
+        "low": 0.7180840833762558,
+        "high": 0.7454515485222188,
         "monte_carlo_se": 0.006921130887102116,
         "confidence": 0.95
       },
@@ -611,8 +611,8 @@
         "count": 3625,
         "total": 4096,
         "rate": 0.885009765625,
-        "low": 0.8748424711016394,
-        "high": 0.8946241858804795,
+        "low": 0.8748424711016598,
+        "high": 0.8946241858804794,
         "monte_carlo_se": 0.004984533705677277,
         "confidence": 0.95
       },
@@ -620,8 +620,8 @@
         "count": 2828,
         "total": 4096,
         "rate": 0.6904296875,
-        "low": 0.676017277998194,
-        "high": 0.7045700056017775,
+        "low": 0.6760172779982059,
+        "high": 0.7045700056022092,
         "monte_carlo_se": 0.007223695108811113,
         "confidence": 0.95
       },
@@ -644,8 +644,8 @@
         "count": 52,
         "total": 4096,
         "rate": 0.0126953125,
-        "low": 0.009495605739472597,
-        "high": 0.01661525174695075,
+        "low": 0.009495605739472604,
+        "high": 0.016615251747107193,
         "monte_carlo_se": 0.0017493121932756338,
         "confidence": 0.95
       },
@@ -653,8 +653,8 @@
         "count": 52,
         "total": 4096,
         "rate": 0.0126953125,
-        "low": 0.009495605739472597,
-        "high": 0.01661525174695075,
+        "low": 0.009495605739472604,
+        "high": 0.016615251747107193,
         "monte_carlo_se": 0.0017493121932756338,
         "confidence": 0.95
       },
@@ -662,8 +662,8 @@
         "count": 52,
         "total": 4096,
         "rate": 0.0126953125,
-        "low": 0.009495605739472597,
-        "high": 0.01661525174695075,
+        "low": 0.009495605739472604,
+        "high": 0.016615251747107193,
         "monte_carlo_se": 0.0017493121932756338,
         "confidence": 0.95
       }

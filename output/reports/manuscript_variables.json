@@ -3,7 +3,7 @@
   "templates": [
     {
       "path": "docs/manuscript/manuscript.md",
-      "sha256": "cb203d4ee12fb522bae21d79694e743e094a5dbb8e1e7e532c215b67b4a7fac6"
+      "sha256": "b7c8127ad7b846e88e6029ef7b8fb9983c40b17ce625a7e238d6e5b35ba817f8"
     },
     {
       "path": "docs/manuscript/supplement.md",
@@ -14,685 +14,685 @@
       "sha256": "cd3d95a29a34288741d8932720a7c5748b9172611f563b641923831d8333c158"
     }
   ],
-  "bundle_sha256": "970e862e6fec4eada9ee62e537dad88f7468f0b8b49c4e228e6d561a6d57c2ab",
+  "bundle_sha256": "0b0f98425658c16e9adb469292fc30fd3b9b46b33e0411a2caeacc8c6cda4530",
   "variables": [
     {
       "name": "STUDY_REPLICATES",
       "value": "1024",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "/design/replicates"
     },
     {
       "name": "STUDY_SENSITIVITY_REPLICATES",
       "value": "128",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "/design/sensitivity_replicates"
     },
     {
       "name": "STUDY_CALIBRATION_REPLICATES",
       "value": "4096",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "/design/calibration_replicates"
     },
     {
       "name": "STUDY_CALIBRATION_SAMPLE_SIZE",
       "value": "64",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "/design/calibration_sample_size"
     },
     {
       "name": "PRACTICE_REPLICATES",
       "value": "512",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/replicates"
     },
     {
       "name": "PRACTICE_CALIBRATION_SAMPLES",
       "value": "24",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/calibration_samples"
     },
     {
       "name": "PRACTICE_ASSESSMENT_SAMPLES",
       "value": "512",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/assessment_samples"
     },
     {
       "name": "PRACTICE_BOOTSTRAP_DRAWS",
       "value": "4095",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/bootstrap_draws"
     },
     {
       "name": "PRACTICE_ACTION_PRECISION",
       "value": "6",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/action_precision"
     },
     {
       "name": "PRACTICE_PRACTICE_COST",
       "value": "0.2",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/practice_cost"
     },
     {
       "name": "PRACTICE_EXAMINABILITY_PREFERENCE",
       "value": "0.4",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/examinability_preference"
     },
     {
       "name": "PRACTICE_PREVIOUS_GAIN_WEIGHT",
       "value": "1",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/previous_gain_weight"
     },
     {
       "name": "PRACTICE_METACOGNITIVE_ACCESS",
       "value": "1",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/metacognitive_access"
     },
     {
       "name": "PRACTICE_PRIOR_PRECISION",
       "value": "2",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/prior_precision"
     },
     {
       "name": "GAZE_SOURCE_SEED",
       "value": "42",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/source_seed"
     },
     {
       "name": "GAZE_SOURCE_STEPS",
       "value": "1000",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/source_steps"
     },
     {
       "name": "GAZE_SOURCE_RUNS",
       "value": "5",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/source_runs"
     },
     {
       "name": "GAZE_TRANSFER_STEPS",
       "value": "128",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/transfer_steps"
     },
     {
       "name": "GAZE_TRANSFER_AMBIGUITY_WEIGHT",
       "value": "0.5",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/transfer_ambiguity_weight"
     },
     {
       "name": "GAZE_TRANSFER_PRECISION",
       "value": "1.5",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/transfer_precision"
     },
     {
       "name": "GAZE_TRAJECTORY_STEPS",
       "value": "20",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/trajectory_steps"
     },
     {
       "name": "GAZE_EXAMPLE_STRATA",
       "value": "0.3, 0.7",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/example_strata"
     },
     {
       "name": "GAZE_REPLICATES",
       "value": "512",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/replicates"
     },
     {
       "name": "GAZE_STEPS",
       "value": "48",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/steps"
     },
     {
       "name": "GAZE_BOOTSTRAP_DRAWS",
       "value": "4095",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/bootstrap_draws"
     },
     {
       "name": "GAZE_ACTION_PRECISION",
       "value": "4",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/action_precision"
     },
     {
       "name": "GAZE_INFORMATION_WEIGHT",
       "value": "4",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/information_weight"
     },
     {
       "name": "GAZE_SACCADE_COST",
       "value": "0.2",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "/design/saccade_cost"
     },
     {
       "name": "BOUNDARY_REPLICATES",
       "value": "512",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/replicates"
     },
     {
       "name": "BOUNDARY_STEPS",
       "value": "24",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/steps"
     },
     {
       "name": "BOUNDARY_PREFIXES",
       "value": "16, 32, 64, 128, 256, 512",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/prefixes"
     },
     {
       "name": "BOUNDARY_PROBE_RELIABILITIES",
       "value": "0.65, 0.8, 0.95",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/probe_reliabilities"
     },
     {
       "name": "BOUNDARY_PROBE_COSTS",
       "value": "0.02, 0.05, 0.1",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/probe_costs"
     },
     {
       "name": "BOUNDARY_ANCHOR_MAPPING",
       "value": "0",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/anchor_mapping"
     },
     {
       "name": "JOINT_DRAWS",
       "value": "16383",
       "source_artifact": "data/gaze_uncertainty.json",
-      "source_sha256": "0d4818a8b0fb0c48c5b6efe06f3580aa538b83da35b6aae0d5e54267f6584662",
+      "source_sha256": "e9d5c3710348b5575d8c79191b4296274cf4cdb1fcde7eec2d5f50f88b0a800c",
       "selector": "/design/draws"
     },
     {
       "name": "JOINT_CONFIDENCE",
       "value": "0.95",
       "source_artifact": "data/gaze_uncertainty.json",
-      "source_sha256": "0d4818a8b0fb0c48c5b6efe06f3580aa538b83da35b6aae0d5e54267f6584662",
+      "source_sha256": "e9d5c3710348b5575d8c79191b4296274cf4cdb1fcde7eec2d5f50f88b0a800c",
       "selector": "/design/confidence"
     },
     {
       "name": "AGENTS",
       "value": "5120",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "count(unique(rows.paired_id))"
     },
     {
       "name": "REPLICATES",
       "value": "1024",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "/design/replicates"
     },
     {
       "name": "STUDY_STRATA",
       "value": "5",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "count(design.luckiness)"
     },
     {
       "name": "STUDY_CONDITIONS",
       "value": "4",
       "source_artifact": "data/study.json",
-      "source_sha256": "f56b7c4eec0fcd43f752905ba1b83680fe0d192514318ad6982f6665b69d3591",
+      "source_sha256": "4df6d9b25ac1e3c03a431eaa76414a4cfb017ba16b9cb76f7ec88f4ac501d499",
       "selector": "count(unique(rows.condition))"
     },
     {
       "name": "PRIMARY_CONTRASTS",
       "value": "8",
       "source_artifact": "data/statistics.json",
-      "source_sha256": "c795074de515745d70721783d53cff5f376695cc470f5ea138cfb897d6944ed4",
+      "source_sha256": "b48bde16d23da3b85162c67f298a44fcf9df5d94e5cb886df196337d240bd344",
       "selector": "count(contrasts)"
     },
     {
       "name": "PRACTICE_CONDITIONS",
       "value": "5",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "count(design.conditions)"
     },
     {
       "name": "PRACTICE_WINDOWS",
       "value": "12",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "count(design.contexts[0].probabilities)"
     },
     {
       "name": "PRACTICE_CONTRASTS",
       "value": "8",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "count(contrasts)"
     },
     {
       "name": "GAZE_LOCATIONS",
       "value": "13",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.coordinates)"
     },
     {
       "name": "GAZE_CONDITIONS",
       "value": "6",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.conditions)"
     },
     {
       "name": "GAZE_EPISODES",
       "value": "18432",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(episodes)"
     },
     {
       "name": "GAZE_CONTEXTS",
       "value": "2",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.contexts)"
     },
     {
       "name": "GAZE_REGION_POSITIVE",
       "value": "5",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.regions=0)"
     },
     {
       "name": "GAZE_REGION_NEGATIVE",
       "value": "5",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.regions=1)"
     },
     {
       "name": "GAZE_REGION_NEUTRAL",
       "value": "3",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.regions=2)"
     },
     {
       "name": "GAZE_WINDOWS",
       "value": "3",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.contexts[0].candidates)"
     },
     {
       "name": "GAZE_CONTRASTS",
       "value": "58",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(contrasts)"
     },
     {
       "name": "GAZE_TRANSFER_RECORDS",
       "value": "40960",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(transfer)"
     },
     {
       "name": "GAZE_TRANSFER_BRIDGES",
       "value": "2",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(unique(transfer.bridge))"
     },
     {
       "name": "GAZE_TRANSFER_COMPARISON_COUNT",
       "value": "4",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.transfer_comparisons)"
     },
     {
       "name": "GAZE_TRANSFER_ENDPOINT_COUNT",
       "value": "2",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(unique(contrasts[experiment=transfer].endpoint))"
     },
     {
       "name": "GAZE_ACTIVE_COMPARISON_COUNT",
       "value": "7",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.comparisons)"
     },
     {
       "name": "GAZE_ACTIVE_ENDPOINT_COUNT",
       "value": "3",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(unique(contrasts[experiment=active].endpoint))"
     },
     {
       "name": "GAZE_TRANSFER_UNIFORMS",
       "value": "127",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "design.transfer_steps - initial location"
     },
     {
       "name": "GAZE_TRANSFER_CONTRASTS",
       "value": "16",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(contrasts[experiment=transfer])"
     },
     {
       "name": "GAZE_ACTIVE_CONTRASTS",
       "value": "42",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(contrasts[experiment=active])"
     },
     {
       "name": "BOUNDARY_UNITS",
       "value": "9216",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(unique(episodes.regime,scene,boundary,replicate))"
     },
     {
       "name": "BOUNDARY_EPISODES",
       "value": "55296",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(episodes)"
     },
     {
       "name": "BOUNDARY_CONDITIONS",
       "value": "6",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.conditions)"
     },
     {
       "name": "BOUNDARY_CELLS",
       "value": "18",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(unique(episodes.regime,scene,boundary))"
     },
     {
       "name": "BOUNDARY_SCENES",
       "value": "3",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.scene_maps)"
     },
     {
       "name": "BOUNDARY_STATES",
       "value": "9",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.scene_maps)^2"
     },
     {
       "name": "BOUNDARY_REGIMES",
       "value": "2",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.regimes)"
     },
     {
       "name": "BOUNDARY_PROBES",
       "value": "3",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.probe_reliabilities)"
     },
     {
       "name": "BOUNDARY_CONTRASTS",
       "value": "84",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(region.intervals)"
     },
     {
       "name": "BOUNDARY_COMPARISONS",
       "value": "7",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.comparisons)"
     },
     {
       "name": "BOUNDARY_VISUAL_COMPARISONS",
       "value": "5",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.comparisons[reference=visual])"
     },
     {
       "name": "BOUNDARY_ENDPOINT_COUNT",
       "value": "2",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.endpoints)"
     },
     {
       "name": "BOUNDARY_EXACT",
       "value": "30",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(exact_offsets)"
     },
     {
       "name": "JOINT_CONFIDENCE_PERCENT",
       "value": "95",
       "source_artifact": "data/gaze_uncertainty.json",
-      "source_sha256": "0d4818a8b0fb0c48c5b6efe06f3580aa538b83da35b6aae0d5e54267f6584662",
+      "source_sha256": "e9d5c3710348b5575d8c79191b4296274cf4cdb1fcde7eec2d5f50f88b0a800c",
       "selector": "100 * design.confidence"
     },
     {
       "name": "JOINT_BLOCKS",
       "value": "3",
       "source_artifact": "data/gaze_uncertainty.json",
-      "source_sha256": "0d4818a8b0fb0c48c5b6efe06f3580aa538b83da35b6aae0d5e54267f6584662",
+      "source_sha256": "e9d5c3710348b5575d8c79191b4296274cf4cdb1fcde7eec2d5f50f88b0a800c",
       "selector": "count(region.blocks)"
     },
     {
       "name": "JOINT_MC_PERCENT",
       "value": "99",
       "source_artifact": "data/gaze_uncertainty.json",
-      "source_sha256": "0d4818a8b0fb0c48c5b6efe06f3580aa538b83da35b6aae0d5e54267f6584662",
+      "source_sha256": "e9d5c3710348b5575d8c79191b4296274cf4cdb1fcde7eec2d5f50f88b0a800c",
       "selector": "100 * design.monte_carlo_confidence"
     },
     {
       "name": "POINTWISE_CONFIDENCE_PERCENT",
       "value": "95",
       "source_artifact": "data/statistical_calibration.json",
-      "source_sha256": "4090bef27bfa4615d041fdb4e0df081136858170ae2b2afce0311586b0a16874",
+      "source_sha256": "5f1efe2cdd6d3477a8a034cb7d12aaef9cab35b9685811836b14d086bd7b1ab4",
       "selector": "100 * (1 - alpha); declared analysis confidence level"
     },
     {
       "name": "POINTWISE_ALPHA",
       "value": "0.05",
       "source_artifact": "data/statistical_calibration.json",
-      "source_sha256": "4090bef27bfa4615d041fdb4e0df081136858170ae2b2afce0311586b0a16874",
+      "source_sha256": "5f1efe2cdd6d3477a8a034cb7d12aaef9cab35b9685811836b14d086bd7b1ab4",
       "selector": "/alpha"
     },
     {
       "name": "POINTWISE_CONFIDENCE",
       "value": "0.95",
       "source_artifact": "data/statistical_calibration.json",
-      "source_sha256": "4090bef27bfa4615d041fdb4e0df081136858170ae2b2afce0311586b0a16874",
+      "source_sha256": "5f1efe2cdd6d3477a8a034cb7d12aaef9cab35b9685811836b14d086bd7b1ab4",
       "selector": "1 - alpha"
     },
     {
       "name": "POINTWISE_LOWER",
       "value": "0.025",
       "source_artifact": "data/statistical_calibration.json",
-      "source_sha256": "4090bef27bfa4615d041fdb4e0df081136858170ae2b2afce0311586b0a16874",
+      "source_sha256": "5f1efe2cdd6d3477a8a034cb7d12aaef9cab35b9685811836b14d086bd7b1ab4",
       "selector": "alpha / 2"
     },
     {
       "name": "POINTWISE_UPPER",
       "value": "0.975",
       "source_artifact": "data/statistical_calibration.json",
-      "source_sha256": "4090bef27bfa4615d041fdb4e0df081136858170ae2b2afce0311586b0a16874",
+      "source_sha256": "5f1efe2cdd6d3477a8a034cb7d12aaef9cab35b9685811836b14d086bd7b1ab4",
       "selector": "1 - alpha / 2"
     },
     {
       "name": "DISPLAY_SCALE",
       "value": "1000",
       "source_artifact": "data/statistics.json",
-      "source_sha256": "c795074de515745d70721783d53cff5f376695cc470f5ea138cfb897d6944ed4",
+      "source_sha256": "b48bde16d23da3b85162c67f298a44fcf9df5d94e5cb886df196337d240bd344",
       "selector": "display convention; estimates remain in native units"
     },
     {
       "name": "GNN_VERSION",
-      "value": "4.1.0",
+      "value": "5.2.0",
       "source_artifact": "data/provenance.json",
-      "source_sha256": "977b8d58b55596e65786a7d8412b7e148b3991c383da75299f56af9b69db6e94",
+      "source_sha256": "dc74d1dccc50581229f8b1bef3022ecfd3a28ae01a33e9acd0f7e895ea5c36b0",
       "selector": "dependencies[distribution=generalized-notation-notation].version"
     },
     {
       "name": "RE_VERSION",
-      "value": "3.0.0",
+      "value": "3.0.1",
       "source_artifact": "data/provenance.json",
-      "source_sha256": "977b8d58b55596e65786a7d8412b7e148b3991c383da75299f56af9b69db6e94",
+      "source_sha256": "dc74d1dccc50581229f8b1bef3022ecfd3a28ae01a33e9acd0f7e895ea5c36b0",
       "selector": "dependencies[distribution=realizing-emptiness].version"
     },
     {
       "name": "PRACTICE_REVERSAL_SCHEDULE",
       "value": "0.85 for 4 windows; 0.15 for 4 windows; 0.85 for 4 windows",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/contexts[-1]/probabilities; run-length encoding"
     },
     {
       "name": "PRACTICE_STATIONARY_PROBABILITY",
       "value": "0.85",
       "source_artifact": "data/emptiness_practice.json",
-      "source_sha256": "b183e103b8ff83dbee55bcaf31494b266ff80d31398a9291a202297cc2408da0",
+      "source_sha256": "1445ece92bd8de1c222014f775b3fab9ae67c46ebf047ac45ff8182c54119c74",
       "selector": "/design/contexts/0/probabilities/0"
     },
     {
       "name": "BOUNDARY_MIDDLE_RELIABILITY",
       "value": "0.8",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "/design/probe_reliabilities[middle]"
     },
     {
       "name": "GAZE_STATIONARY_SEQUENCE",
       "value": "0,0,0",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "design.contexts[name=stationary].candidates"
     },
     {
       "name": "GAZE_REVERSAL_SEQUENCE",
       "value": "0,2,0",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "design.contexts[name=reversal].candidates"
     },
     {
       "name": "BOUNDARY_ALTERNATIVE_RESPONSES",
       "value": "2",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(design.scene_maps) - 1"
     },
     {
       "name": "BOUNDARY_QUERIES",
       "value": "16",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "count(gaze.design.coordinates) + count(design.probe_costs)"
     },
     {
       "name": "BOUNDARY_ENCODING_LABELS",
       "value": "H0, H1, H2",
       "source_artifact": "data/boundary_gaze.json",
-      "source_sha256": "982383b0ff6a1920edb5f49773bd50f80ed6213ec2d2eb0ac321b2cbe2c1394e",
+      "source_sha256": "dbea7baeb600bd97eddc90c8ecc3e5504c8193262282e0c5aef41539281c2e48",
       "selector": "indices(design.scene_maps)"
     },
     {
       "name": "MODEL_ATTENTION_LOCATIONS",
       "value": "13",
       "source_artifact": "data/attention.json",
-      "source_sha256": "f6af70311dff79668cba64ce0ceba90a036b8135ca782320de46c6f8d78426f9",
+      "source_sha256": "34346585c0860bd5deda5aa764e03ed71deb92fa8f06ec9e6cd7c68b5846e690",
       "selector": "count(rows[0].beliefs[0])"
     },
     {
       "name": "GAZE_CANDIDATES",
       "value": "3",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.channels[0][0])"
     },
     {
       "name": "GAZE_REGION_COUNT",
       "value": "3",
       "source_artifact": "data/gaze.json",
-      "source_sha256": "8e0a9816909cb68c17c2e9426374ee62be60645d0f41968770d52a0b747bda9d",
+      "source_sha256": "77f878f2ea049f312f1c3a9822a352cbdeae1054b17ac78f6f626dd54fab741e",
       "selector": "count(design.channels)"
     },
     {
@@ -853,7 +853,7 @@
       "name": "SOURCE_BELIEF_AGENTS",
       "value": "1000",
       "source_artifact": "data/source_reconstruction.npz",
-      "source_sha256": "7e818d4e4b63799bde718ad68a3fb5113d8fce291862ed7ac4db09e04b48c5c3",
+      "source_sha256": "16016b987f9dbcdf1d27143ecba3f11efe6dea71bf4037a0f7c19d1e575bcff9",
       "selector": "baseline.shape[0]"
     },
     {
@@ -1018,5 +1018,5 @@
     "Discussion",
     "References"
   ],
-  "composed_sha256": "0f3a29d2cf9952cda6d6f32251fb34154512f8dec2242911a42f3d6e175fbfc1"
+  "composed_sha256": "f9d4af1708a282d25327e7eeecc01e93cf4b5e0f4b89e25d8340ad0c2bcb013c"
 }

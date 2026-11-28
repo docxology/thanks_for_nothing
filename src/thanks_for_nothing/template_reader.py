@@ -156,7 +156,7 @@ def stage_reader(root: Path) -> None:
         msg = "Retained composition does not have its complete scientific figure inventory"
         raise ValueError(msg)
 
-    front = ["# Archived graphical abstracts and model card"]
+    front = ["# Graphical abstracts and model card"]
     additions = {"reader-cover.png": (source / "assets/emptiness-cover-v0.3.png").read_bytes()}
     for filename, caption in FRONT_MATTER:
         path = f"frontmatter/{filename}"

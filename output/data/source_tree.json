@@ -1,7 +1,11 @@
 {
   "schema": "thanks_for_nothing.source_tree.v1",
-  "package_version": "0.11.0",
+  "package_version": "0.11.1",
   "files": [
+    {
+      "path": "data/AGENTS.md",
+      "sha256": "a01218f0f891585df28d526429f7c5b14705504e37fd329992169cc13835aef4"
+    },
     {
       "path": "data/artwork/provenance.json",
       "sha256": "0983a545b2336efb1de443a3542e4dc01108960c47a625af1934b9379e3d17bd"
@@ -16,7 +20,7 @@
     },
     {
       "path": "data/provenance/realizing-emptiness-currentness.json",
-      "sha256": "b574278af2ae9c801edad638a5a766b88d05bf6562af7ff0eafdf3cfd4dc7cbb"
+      "sha256": "08a5dfb509861250308f508d30d1cbda15716ee495f8841963cfbb9774eae3d8"
     },
     {
       "path": "data/publication/zenodo-draft.json",
@@ -83,8 +87,20 @@
       "sha256": "ab9f36b515d1534d24b7e676841fa5cea7c264370f6ee566798c8b1b3de62510"
     },
     {
+      "path": "docs/CONTEXT.md",
+      "sha256": "4ecfa35345c00e2671ed3b7aeffe6c2a4f7aa9972691cc4d32a0b57213a4889f"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "sha256": "647a3a44befecc1dc5d54e32961d1a802e71f760db21880a1e05fcaf88911b93"
+    },
+    {
       "path": "docs/README.md",
-      "sha256": "d4b2b5efa8f33ceb13412e886e6f64da8437d7e64b64d3ca8ebd8b29d422b477"
+      "sha256": "56ac9538968328174a068fa6b0c3ffe5cb7d7ecb1254586a60c921865b3d3f56"
+    },
+    {
+      "path": "docs/TODO.md",
+      "sha256": "1b17ad5e376b686fafa66c35f8f7645ab47037b799b9276660e74340840f326f"
     },
     {
       "path": "docs/architecture.md",
@@ -92,11 +108,11 @@
     },
     {
       "path": "docs/bootstrap-availability-research.md",
-      "sha256": "d2ba5420cf36a8ef3e8e2fe1c9af88056bee44116eab2820eb0d4207af3d934e"
+      "sha256": "0f17e108f14c882c03645ea0db9f02b6b486be74bde62b7b7a838e750e897fd8"
     },
     {
       "path": "docs/boundary-gaze-design.md",
-      "sha256": "d1c958c68da4259d2adb54a2be5040e647ff7b281da12c96b647c7a19b61e0e1"
+      "sha256": "fe2169a8b48c51b64669e23dd6a017fb6c318a73cf7f05440b906811b77aad72"
     },
     {
       "path": "docs/boundary-gaze-research.md",
@@ -104,11 +120,11 @@
     },
     {
       "path": "docs/emptiness-integration-research.md",
-      "sha256": "09b667c1bc01538cfb042d7ea06664854aeb11503b9eca4f040d4fb29fe0a050"
+      "sha256": "3c841b40f988da91dd2c11c5d45f48c215a966821c6f488afbdf60ba011f5b14"
     },
     {
       "path": "docs/emptiness-practice.md",
-      "sha256": "09d418ff1659dd3d0e9ba713d77688976f6c742ee1b57be5e20c8fe46e7d432f"
+      "sha256": "c18da8a9b4f6557bea399362404549b78dbaac12cd453c7b59e7cb5cd4055cd4"
     },
     {
       "path": "docs/evidence-ceilings.md",
@@ -116,7 +132,7 @@
     },
     {
       "path": "docs/exact-decisions.md",
-      "sha256": "02905de89a2b5e27b2f7a482ffb90c72e7fd38a5ce43989735431a2c1e1463c6"
+      "sha256": "a24f9eba8744de66ecc443935f745d310cdf7e1133c7e218deed3cfe60dbe76b"
     },
     {
       "path": "docs/external-inputs.md",
@@ -124,7 +140,7 @@
     },
     {
       "path": "docs/gaze-experiments.md",
-      "sha256": "369d82c3605a6817f5d520f41dd7659d176054578a0e34e049d48622d1729fc7"
+      "sha256": "0ef56dd995fd62b3778e0f6ede90130a44b76ab04e31a9ad52aeaf6e6c80c9c7"
     },
     {
       "path": "docs/joint-uncertainty.md",
@@ -133,6 +149,10 @@
     {
       "path": "docs/maintext-scholarship-research.md",
       "sha256": "2575a0fa52f73ba52af7bf3a54b0a29476f55513105f2a1bd0e150863e6f0c35"
+    },
+    {
+      "path": "docs/manuscript/README.md",
+      "sha256": "8f082c00e71dce4b850a5d2c694c3e3128194b33b5df79596cbe996b180901f2"
     },
     {
       "path": "docs/manuscript/assets/cover-provenance.json",
@@ -147,6 +167,10 @@
       "sha256": "cd3d95a29a34288741d8932720a7c5748b9172611f563b641923831d8333c158"
     },
     {
+      "path": "docs/manuscript/config.yaml",
+      "sha256": "35f1209689f2831e1436321c30fcc0efc903e7e3267c28df7e13ffd8929881cf"
+    },
+    {
       "path": "docs/manuscript/filters/formalisms.lua",
       "sha256": "a8b6d34266aae4f84a046a99d31365172f3fb769d3647bd98bc7c959ff8e84d9"
     },
@@ -156,15 +180,19 @@
     },
     {
       "path": "docs/manuscript/manuscript.md",
-      "sha256": "cb203d4ee12fb522bae21d79694e743e094a5dbb8e1e7e532c215b67b4a7fac6"
+      "sha256": "b7c8127ad7b846e88e6029ef7b8fb9983c40b17ce625a7e238d6e5b35ba817f8"
     },
     {
       "path": "docs/manuscript/metadata.yaml",
-      "sha256": "bcd9099eb8a65220adac9e73e90b0afc1bb871ca0059bc610c51b9d9569d62c3"
+      "sha256": "41374ac3564f36f62b2c708f9bc3ca96409e6da0cae64a47353988e45d58722f"
+    },
+    {
+      "path": "docs/manuscript/preamble.md",
+      "sha256": "bfee2d8394eacd3b6597f74f4263cd2e80580ded8f06d65a39acb7ecef90c3ee"
     },
     {
       "path": "docs/manuscript/references.bib",
-      "sha256": "31f44f38d5777747f9d41448d39928d7c9d6bf18e0465665bd4732b1443c948b"
+      "sha256": "430c002cf8f12b05af1b74c8e88616f0e8def28b7144f4ec436840ffd87f0c3f"
     },
     {
       "path": "docs/manuscript/supplement.md",
@@ -180,7 +208,7 @@
     },
     {
       "path": "docs/manuscript-reading-guide.md",
-      "sha256": "d206f3accf7b7cb6b779b52486a0055913abdce8d2b1c7e68184962783e6a4b5"
+      "sha256": "57c7433dabc2525c9cf6c075538e81ea6449675a26381633115644fc91321775"
     },
     {
       "path": "docs/manuscript-values.md",
@@ -188,7 +216,7 @@
     },
     {
       "path": "docs/model-contract.md",
-      "sha256": "8c9d268405e4305ad8cce274a5cf7f7e45f6293aaa92a900a2787fbb6878ac9d"
+      "sha256": "f85ef709ac965da79b0514e953f05dc746963231962132a9cfb4a30d2ddac85f"
     },
     {
       "path": "docs/notebook-audit.md",
@@ -200,7 +228,7 @@
     },
     {
       "path": "docs/publication-handoff.md",
-      "sha256": "0a4844e71d3002f29228a1759857e23fb91c276becea13fc8f1c1c4c87c6f6b3"
+      "sha256": "cfca6876a76f81bdda6d1b75e27f48f718c9535d0f496dc80e33476fec60c3fa"
     },
     {
       "path": "docs/publication-license-audit-20261020.md",
@@ -208,11 +236,11 @@
     },
     {
       "path": "docs/reproducibility.md",
-      "sha256": "c2503c77ef89b6ef6ae71ee804da5bd898996a477ef57dab7d4ffd862f02b7c9"
+      "sha256": "c83a6f9b915ec2188652225cdd583fed45953c5cf3825ccf6c57385ca94f939d"
     },
     {
       "path": "docs/research/claim-support-20261020.md",
-      "sha256": "f796507071f5c18ceb5fc572c67220d231a95fb58221c79e21c882ba784a584c"
+      "sha256": "463c30f256452e4c31e789e7de55f2f77a33ca8188becbdb408de129b3f146c5"
     },
     {
       "path": "docs/research/relational-and-first-person-20261020.md",
@@ -260,7 +288,7 @@
     },
     {
       "path": "docs/selection-scoring-research.md",
-      "sha256": "8c0b055642382c2ad329005fc2c6e7e49cce9169f3116404e2deb268b454385f"
+      "sha256": "590c5cb661223f13729a67a6e8e2a6bf96ecc56967ab576eda69bd1916854ac9"
     },
     {
       "path": "docs/simulation-design-research.md",
@@ -272,19 +300,23 @@
     },
     {
       "path": "docs/statistics.md",
-      "sha256": "6232efbc4698d6482f30a8919772303da0a5e7007013f8f3b03089236f44a92b"
+      "sha256": "195762d7cd404f82451d0123a7555d8c377b54891d6052abe4c4771f5f1ff76d"
     },
     {
       "path": "docs/visualizations.md",
-      "sha256": "e8e28d7f0b08b86895c062e76cd3a1bfd288556b8ca7120c7af64f934dee6b25"
+      "sha256": "6f8556489d201a91f567a0ff5f6fb97ffced00260d120ca6a167772408e4db74"
     },
     {
       "path": "docs/wisdom-traditions.md",
-      "sha256": "66522249521b8b623c33e3a2ba2b65ad99824b0c730401e102d89739249b31a7"
+      "sha256": "5181496757d0b1558e756380174e8a1b1c77f529191328a3695db1a097341913"
     },
     {
       "path": "docs/yarbus-research.md",
       "sha256": "20130d3ddaca7df21b32cf34000429f59c110d95e19a47d1070dfb35145fb261"
+    },
+    {
+      "path": "notebooks/AGENTS.md",
+      "sha256": "c05d20d3149401481b1d780dcabc3d1210bfdec324a354280269278f3126371b"
     },
     {
       "path": "notebooks/belief_updating.ipynb",
@@ -292,7 +324,7 @@
     },
     {
       "path": "notebooks/boundary_gaze.ipynb",
-      "sha256": "fc4b04bccac0201351c2bdb50d951c7aa58d3cdf1fff987027419d3902b83ef7"
+      "sha256": "424888e6b6cfb4f6a6aea80a0f2a944c5ced338aab85a0c05d4aeea9b654025f"
     },
     {
       "path": "notebooks/gaze_emptiness.ipynb",
@@ -304,7 +336,11 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "e712295413f71483aaae47a9d38b85ef2b42e7b38259acebc8e3b0b65add3bdd"
+      "sha256": "07e513943bb65d7fc00d88ab507b20fc99d2e308e599a7fe5fd8ecfbbd07363d"
+    },
+    {
+      "path": "scripts/AGENTS.md",
+      "sha256": "c86ff860ed47c70a387ee246341e11786d71a1650462d37ddf74f4acd56a32c8"
     },
     {
       "path": "scripts/acquire_external_inputs.py",
@@ -327,8 +363,16 @@
       "sha256": "ee70a0b832f0ac7faf5cb7d869a435742e93a505486c201bc169ee6ac322f2c5"
     },
     {
+      "path": "scripts/z_generate_manuscript_variables.py",
+      "sha256": "0fa2743123a87344786bd0f411bd5717d4124dcc466d5ac75655ed7b5329952a"
+    },
+    {
+      "path": "src/AGENTS.md",
+      "sha256": "eadeeebbdfda3cf0d91adc9c442faeecdfcd49b50b02d9c473c1e28d1d55a20b"
+    },
+    {
       "path": "src/thanks_for_nothing/__init__.py",
-      "sha256": "06adc8c2deda80c9c8883420e633ca61507dbe60b137468a831b41310392c5e3"
+      "sha256": "8f06eb74c72498b73ec917f0b4477df6bb3598a82269e9be8c19d1837e3f2d6e"
     },
     {
       "path": "src/thanks_for_nothing/analysis_design.py",
@@ -440,7 +484,7 @@
     },
     {
       "path": "src/thanks_for_nothing/documentation.py",
-      "sha256": "e366432aff67ebf4de4732a3a3fd14cc423c2a17a13fbd0788ce61a484822b68"
+      "sha256": "16193d4552537371d3837c3316482fad1f0d5f9057046e1d9f2915ba8e16b203"
     },
     {
       "path": "src/thanks_for_nothing/documentation_products.py",
@@ -732,11 +776,11 @@
     },
     {
       "path": "src/thanks_for_nothing/provenance.py",
-      "sha256": "bba402a40d3a054237e62896c8ab5362c34682e73ac7c7404717d9c7057f6007"
+      "sha256": "3a9b144db15832020d45f89bb5262d09ae5c4d7f3ab0d4f107dce5d11ecbd6ba"
     },
     {
       "path": "src/thanks_for_nothing/publication.py",
-      "sha256": "55d001cc50bece9198494a8ae45a675929a12f40f8d56e92df46b3e1be32e901"
+      "sha256": "089594792cd4dd303d7c6c45a5db7c65c9832b7acae24521ea1bb29fca0aeb4d"
     },
     {
       "path": "src/thanks_for_nothing/publication_checks.py",
@@ -813,6 +857,10 @@
     {
       "path": "src/thanks_for_nothing/task_figures.py",
       "sha256": "0f1386f66ab1bcd9e217c9ae19c86a53e6396921a8c59576ef2529e2a0f0c384"
+    },
+    {
+      "path": "src/thanks_for_nothing/template_reader.py",
+      "sha256": "8d4687c1999f621ecf96b890ef349fe9013c97994a6709cff2854421533546db"
     },
     {
       "path": "src/thanks_for_nothing/tradition_figures.py",
@@ -932,8 +980,8 @@
     },
     {
       "path": "uv.lock",
-      "sha256": "49413cd3d5e2fd07e3470e950f5b8f22d3a4f1cf682ad26fac36b67a3f29d84b"
+      "sha256": "96ebad8ae54b5599f091e1239187507fb7577cea64dc57d94aaef2c68faa6767"
     }
   ],
-  "tree_sha256": "f71abc47a28ce38ed9047c0260af76b778b4c1c83ef011a833a5f796f1c81825"
+  "tree_sha256": "10deceabd72e374079a327049c72e623cb6c780dfe870269c3e96055cae3f671"
 }
