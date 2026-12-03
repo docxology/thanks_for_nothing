@@ -45,6 +45,9 @@ review, begin with the scholarship synthesis and evidence ceilings.
 
 ## Source and research dossiers
 
+The [research directory](research/README.md) indexes the dated scholarship
+dossiers and links the offline checks and archive reader.
+
 | Material | Inspected scope |
 | --- | --- |
 | [Source-paper analysis](source-paper-analysis.md) | Archived preprint and its modeling claims |
