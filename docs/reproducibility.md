@@ -137,6 +137,23 @@ reported values against the archived results. Keep the original release
 checksums with the archive. Record PDF metadata and resource diagnostics with
 the run that produced them.
 
+### Published practice replay
+
+The [published replay checks](../tests/test_published_practice_replay.py) verify
+both compressed and expanded SHA-256 digests for the three v0.11.1 records.
+On CPython 3.14.10 with Linux x86-64 and glibc 2.41, the native practice check
+also regenerates the full record and verifies its expanded digest.
+
+A separate arithmetic control reconstructed the full expanded v0.11.0 practice
+record on that same Linux runtime. It generated the rows from source, used the
+binary64 value of `log1p(-forecast)` rounded from high precision, and recomputed
+the paired contrasts with the normal typed writer. The result matched the
+historical practice SHA-256. [Historical record pins](https://github.com/docxology/thanks_for_nothing/blob/ce00ab04a6d3e41c2374903728d76893331655bb/configs/retained-records.json)
+
+The two tags pin the same three [externally acquired inputs](external-inputs.md).
+The historical producer’s OS, architecture and math library and the full
+native replay of its three records remain open in [issue #14](https://github.com/docxology/thanks_for_nothing/issues/14).
+
 ## Requalify an editorial revision
 
 Keep the previous PDF, reports and source receipt before regenerating the main
