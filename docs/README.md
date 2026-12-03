@@ -19,6 +19,7 @@ review, begin with the scholarship synthesis and evidence ceilings.
 
 | Reader's question | Guide |
 | --- | --- |
+| What should I check when editing documentation or the paper? | [Documentation contributor guide](AGENTS.md) · [Manuscript contributor guide](manuscript/AGENTS.md) |
 | Where are the paper's canonical source and the pinned offline reader build? | [Manuscript source and render guide](manuscript/README.md) |
 | What are the original research questions and interpretation boundaries? | [Research contract](CONTEXT.md) |
 | Which visual rules apply to figures and tables? | [Design contract](DESIGN.md) |
