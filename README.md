@@ -1,5 +1,7 @@
 # Thanks for Nothing
 
+**Publication:** Thanks for Nothing — Daniel Ari Friedman. Archived on Zenodo: [10.5281/zenodo.23402517](https://doi.org/10.5281/zenodo.23402517) · [Cite this work](CITATION.cff)
+
 A research package and manuscript about gratitude, absence, model
 revisability and the practice of realizing emptiness. It reconstructs the supplied
 gratitude and attention notebooks, implements corrected paired experiments, and
