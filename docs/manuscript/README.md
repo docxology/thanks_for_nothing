@@ -4,8 +4,8 @@ The [main text](manuscript.md), [technical supplement](supplement.md),
 [caption catalog](captions.yaml), and [bibliography](references.bib) are the
 authoring sources. The [reading guide](../manuscript-reading-guide.md) maps each
 question to its methods and complete evidence. The package's
-[metadata](metadata.yaml), filters, templates, and cover provenance remain the
-authority for the original production format. [Manuscript production](../manuscript-production.md)
+[metadata](metadata.yaml), [Pandoc filter](filters/README.md), [HTML template](templates/README.md),
+and [cover assets](assets/README.md) describe the native production format. [Manuscript production](../manuscript-production.md)
 
 ## Render the reproduction edition
 
