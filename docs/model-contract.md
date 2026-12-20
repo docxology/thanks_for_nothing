@@ -87,6 +87,32 @@ A/B/C/D through the actual GNN/pymdp executor. New finite evaluators consume
 admitted parameters and independent evidence oracles; a dependency import alone
 is not evidence that a backend executed an experiment.
 
+## Model loading and validation interfaces
+
+The [lockfile](../uv.lock) records the dependency revisions and Python
+markers for the [upstream admission package](../pyproject.toml). For the
+documented Python 3.14 environment, it selects Realizing Emptiness 3.0.1 at
+`b60bc5ab222fa27b4e4e3500bca4d8a29cb1966d`, Generalized Notation Notation
+5.2.0 at `4a7cccce6d4d7cb483f00323ec5cdd79300f3464`, and
+`inferactively-pymdp` 1.0.5. The [released model-card JSON](../output/frontmatter/gnn-model-card.json)
+records the installed versions and Git origins where present. The
+[provenance record](../output/data/provenance.json) records the executing GNN parser and Realizing Emptiness registry modules and their source digests.
+
+| Interface | Accepted input and result |
+| --- | --- |
+| [`load_model(model_id, specification_dir=None)`](../src/thanks_for_nothing/specifications.py) | Reads a UTF-8 `<model_id>.gnn.md` from the packaged models or the supplied directory. It returns an `AdmittedModel` with canonical A/B/C/D tensors, the source text and digest, and parameters as JSON. A missing file raises `FileNotFoundError`. |
+| [`admit_model_source(source, model_id)`](../src/thanks_for_nothing/specifications.py) | Parses and admits text through the upstream registry and validates the local tensor structure. Probability normalization failures raise `ContractError`. Malformed declarations or tensors raise their parser or validation errors. |
+| [`load_study(specification_dir=None)`](../src/thanks_for_nothing/specifications.py) | Loads the `gratitude` model and its validated `Design`. It expects three observations, two states and one action. It also checks distinct luckiness strata, interior prior bounds, and normalized news channels. |
+| [`gnn_graphs_valid(output, bundle)`](../src/thanks_for_nothing/gnn_graphs.py) | Checks the graph catalog against the admitted model bundle, validates artifact paths and digests, and compares new renderer output with the retained RGBA pixels and statistics. A failed check or an I/O or value error returns `False`. |
+| [`standalone_model(family, tensors, context=...)`](../src/thanks_for_nothing/standalone_gnn.py) | Compiles and admits a complete declaration for a registered family. An unrecognized family raises `ContractError`. An active generative run retains the declaration and its consumer and origin bindings. |
+| [`conditional_model(family, channels, prior, preferences, context=...)`](../src/thanks_for_nothing/standalone_gnn.py) | Accepts a query × observation × latent array, a latent prior, and an observation preference vector. A shape mismatch or out-of-range initial query raises `ContractError`. It returns the admitted joint-state model. |
+| [`conditional_channels(model, queries)`](../src/thanks_for_nothing/standalone_gnn.py) | Restores query × observation × latent channels from the admitted likelihood. Pass the query count used at admission. An incompatible reshape raises `ValueError`. |
+
+The [graph catalog](../output/data/gnn_graphs.json) records parser and renderer
+digests and per-asset SHA-256 values. The [model-card generator](../src/thanks_for_nothing/gnn_model_card.py)
+binds the catalog to the admitted numerical consumers and includes each
+declaration, tensor set, parameter map and native asset list in the JSON card.
+
 ## Corrected recall and independent assessment
 
 Each independently seeded agent-world unit receives shared environmental states
