@@ -112,7 +112,7 @@ The relevant local Realizing Emptiness sources inspected are `src/modeling/speci
 
 ## Reproduction receipts
 
-Receipt root: `/Volumes/GitVault/Local/evidence/thanks-for-nothing-gaze-20261015/research/`. `inspect_sources.py` is the exact executable research probe; `inspection.log`, `source-inventory.json` and `source-five-run-states.npz` record its full run. `paper-figure-5.png` and `yarbus-cell-1-output-1.png` retain the visual comparison. Primary web captures, original artwork and HTTP headers are retained alongside `artifact-manifest.json` with lengths and SHA-256 values. The repository's selected header copies omit response-cookie fields and normalize line endings; their manifest records both the release-copy and original-capture hashes. Original headers remain in external task evidence.
+Receipt root: `${WORK_ROOT}/Local/evidence/thanks-for-nothing-gaze-20261015/research/`. `inspect_sources.py` is the exact executable research probe; `inspection.log`, `source-inventory.json` and `source-five-run-states.npz` record its full run. `paper-figure-5.png` and `yarbus-cell-1-output-1.png` retain the visual comparison. Primary web captures, original artwork and HTTP headers are retained alongside `artifact-manifest.json` with lengths and SHA-256 values. The repository's selected header copies omit response-cookie fields and normalize line endings; their manifest records both the release-copy and original-capture hashes. Original headers remain in external task evidence.
 
 Invocation from the repository after binding the supplied external environment:
 
@@ -120,7 +120,7 @@ Invocation from the repository after binding the supplied external environment:
 uv run --no-sync python "$RESEARCH_RECEIPTS/inspect_sources.py"
 ```
 
-The recorded runtime has both `sys.prefix` and `sys.base_prefix` on GitVault. The complete environment binding and invocation are in `run-research.sh`; cache, temporary files and bytecode policy are explicit there.
+The recorded runtime has both `sys.prefix` and `sys.base_prefix` in the selected workspace. The complete environment binding and invocation are in `run-research.sh`; cache, temporary files and bytecode policy are explicit there.
 
 | Acceptance scenario | Binary observable | Captured artifact |
 | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 Research date: 2026-10-15 (America/Los_Angeles; retrieval receipts use UTC). Baseline: private Thanks for Nothing commit `fa237e544d445ac81b4420bd86b59fb34445dfae`, v0.5.0. This dossier supplies five focused additions and proposed manuscript changes. It does not certify the subsequent implementation, statistical coverage, manuscript render or release. No publication or DOI action was performed.
 
-The complete manuscript and existing scholarship/research dossiers were read, with particular attention to the eight primary hypotheses, sixteen transfer contrasts, forty-two active-policy contrasts, independent assessment and the distinction between appreciation, access, revision and realization. Existing dossier results were treated as historical reports, not rerun evidence. Fresh observations here concern the source texts and metadata below. Source receipts, extraction outputs, failed responses and verification artifacts are under `/Volumes/GitVault/Local/evidence/thanks-for-nothing-v060-20261015/research/` (called the **receipt root** below).
+The complete manuscript and existing scholarship/research dossiers were read, with particular attention to the eight primary hypotheses, sixteen transfer contrasts, forty-two active-policy contrasts, independent assessment and the distinction between appreciation, access, revision and realization. Existing dossier results were treated as historical reports, not rerun evidence. Fresh observations here concern the source texts and metadata below. Source receipts, extraction outputs, failed responses and verification artifacts are under `${WORK_ROOT}/Local/evidence/thanks-for-nothing-v060-20261015/research/` (called the **receipt root** below).
 
 ## Five primary-source additions
 

@@ -78,7 +78,7 @@ No empirical numeric effect, Buddhist consensus claim, clinical claim or claim o
 
 ## Reproduction and evidence
 
-Evidence directory: `Local/evidence/thanks-for-nothing-v090-20261016/research/` relative to the GitVault volume. Parent-authorized scope places research receipts there. No active current-attempt directory was returned by `omo-agent-toolkit ulw-loop status --json` (error `ULW_LOOP_PLAN_MISSING`).
+Evidence directory: `Local/evidence/thanks-for-nothing-v090-20261016/research/` relative to the study volume. Parent-authorized scope places research receipts there. No active current-attempt directory was returned by `omo-agent-toolkit ulw-loop status --json` (error `ULW_LOOP_PLAN_MISSING`).
 
 HTTP acquisition used `curl -L --max-time 40/45 --dump-header <name>.headers --output <name> --write-out '%{http_code}\n%{url_effective}\n%{content_type}\n' <source-url> > <name>.status`. Each status file records the final URL and content type, including failures. PDF text extraction used `pdftotext -layout`; scanned philosophy pages used `pdftoppm -f 1 -l 16 -scale-to 1800 -png` and `tesseract` with preserved logs. PMC body text was extracted with BeautifulSoup from the downloaded HTML.
 
@@ -89,4 +89,4 @@ HTTP acquisition used `curl -L --max-time 40/45 --dump-header <name>.headers --o
 | Gate can reject false full text | Verifier applies `actual_pdf` to failed author-site `goh2023.pdf` | HTML response rejected despite PDF filename | `verification.log`, `goh2023.pdf.status`, preserved body |
 | Precise reading scope and limitations | Targeted section/page inspection documented above | Each recommendation has access scope, locator and evidence ceiling | This dossier; source/OCR artifacts |
 
-Verification invocation: `UV_CACHE_DIR=<existing-external-cache> UV_LINK_MODE=copy TMPDIR=<v090-evidence>/tmp <verified-external-venv>/bin/python <research-dir>/verify_research.py > <research-dir>/verification-final.log`. The final log records the exact expanded invocation, environment, working directory, `sys.prefix` and `sys.base_prefix`; both prefixes resolve on GitVault. The verifier records availability/identity, not independent scholarly review, experiment replication or approval of manuscript implementation. Verification logs are excluded from their own artifact manifest.
+Verification invocation: `UV_CACHE_DIR=<existing-external-cache> UV_LINK_MODE=copy TMPDIR=<v090-evidence>/tmp <verified-external-venv>/bin/python <research-dir>/verify_research.py > <research-dir>/verification-final.log`. The final log records the exact expanded invocation, environment, working directory, `sys.prefix` and `sys.base_prefix`; both prefixes resolve in the selected workspace. The verifier records availability/identity, not independent scholarly review, experiment replication or approval of manuscript implementation. Verification logs are excluded from their own artifact manifest.

@@ -68,7 +68,7 @@ Existing local originals were located at `data/scholarship/receipts/revision/mor
 
 Promote the reasoning already developed in the supplement rather than adding an independent literature survey. Methods should explain the inferential target and unit; Results should state what changes across controls and contexts; Discussion should connect those patterns to identifiable future measurements. Retain all adverse findings and avoid adding numerical human comparisons to the simulation results.
 
-Verification used the environment bindings supplied for this review. The external volume was mounted, and the invoked Python environment and base interpreter both resolved on GitVault. `omo-agent-toolkit ulw-loop status --json` reported no active plan, so artifacts use `.omo/evidence/`.
+Verification used the environment bindings supplied for this review. The external volume was mounted, and the invoked Python environment and base interpreter both resolved in the selected workspace. `omo-agent-toolkit ulw-loop status --json` reported no active plan, so artifacts use `.omo/evidence/`.
 
 | Scenario | Invocation | Binary observable | Captured artifact |
 | --- | --- | --- | --- |
