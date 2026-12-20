@@ -4,7 +4,7 @@ Research dossier, 19 October 2026. This is a methodological handoff, not a repor
 
 ## Verified source readings
 
-Full bodies were acquired from Europe PMC, PMC or author-hosted copies. Publisher-deposited Crossref metadata was freshly retrieved for all four sources. The external receipt root is `Local/tmp/tfn-experiment-review-20261019/research/` relative to the mounted GitVault root; `retrievals.json` records URLs, actual UTC start/completion times, status, byte size and SHA256. Local text filenames below resolve there. Existing reports were used for navigation, not as proof of source content. No full publisher body was added to the repository.
+Full bodies were acquired from Europe PMC, PMC or author-hosted copies. Publisher-deposited Crossref metadata was freshly retrieved for all four sources. The external receipt root is `Local/tmp/tfn-experiment-review-20261019/research/` relative to the selected workspace root; `retrievals.json` records URLs, actual UTC start/completion times, status, byte size and SHA256. Local text filenames below resolve there. Existing reports were used for navigation, not as proof of source content. No full publisher body was added to the repository.
 
 ### Morris, White and Crowther (2019): strengthen an existing citation
 

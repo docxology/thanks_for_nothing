@@ -11,7 +11,7 @@ Verified 2026-10-15. This research note proposes five additions to the existing 
 
 The selection is targeted, not systematic. Emmons and McCullough (2003) is already cataloged as `emmons2003`; duplicating it would add little. Five inspected primary papers/framework contributions below address distinct gaps. Framework and review articles are primary sources for their authors' proposals, not primary empirical confirmation of the studies they summarize. No effect estimates from their cited studies are imported here.
 
-Evidence root: `/Volumes/GitVault/Local/evidence/thanks-for-nothing-v040-20261015/research/`. The receipt names below are relative to that directory. Bibliographic JSON was fetched directly from Crossref; full text was acquired independently from the journal, PMC/Europe PMC, or an institutional host. `verified-bibliography.jsonl` is a compact metadata extract. See the final verification ledger for content checks and preserved failures.
+Evidence root: `${WORK_ROOT}/Local/evidence/thanks-for-nothing-v040-20261015/research/`. The receipt names below are relative to that directory. Bibliographic JSON was fetched directly from Crossref; full text was acquired independently from the journal, PMC/Europe PMC, or an institutional host. `verified-bibliography.jsonl` is a compact metadata extract. See the final verification ledger for content checks and preserved failures.
 
 ## Five source dossiers
 
