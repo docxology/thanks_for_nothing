@@ -369,6 +369,6 @@ the displayed translation's copyright, not the ancient epistle.
   of each excerpt was rejected by the same comparison. All remain below the
   25-word ceiling; the Sanskrit separator is punctuation, and the printed
   ellipsis separates two words in the Berakhot excerpt.
-- GitVault was confirmed mounted before the write. No raw copyrighted source
+- The study volume was confirmed mounted before the write. No raw copyrighted source
   downloads, task cache files, remote writes or commits were made. The sole
   authored artifact is this dossier; other workers' changes were preserved.

@@ -48,8 +48,8 @@ distributed output directory before rebuilding when comparing an exact release.
 
 ## Author's local runtime and storage
 
-The author's GitVault workflow keeps source, Python installation, virtual environment, outputs, temporary files
-and task caches on the mounted GitVault volume. Bind `UV_PROJECT_ENVIRONMENT`,
+The author's workspace workflow keeps source, Python installation, virtual environment, outputs, temporary files
+and task caches on the approved project storage. Bind `UV_PROJECT_ENVIRONMENT`,
 `UV_PYTHON`, `UV_PYTHON_INSTALL_DIR`, `UV_CACHE_DIR`, `TMPDIR`,
 `MPLCONFIGDIR` and notebook runtime/cache directories before source work.
 Use `UV_LINK_MODE=copy` for cross-volume uv operations. Do not create an internal

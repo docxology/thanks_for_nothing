@@ -7,7 +7,7 @@ conceptual foundations, gaze interpretation and empirical-design sections were
 consulted. The four recommended DOIs below were absent from the inspected catalog.
 
 Raw bodies, HTTP headers, extracted reading text, metadata and verification are
-in `/Volumes/GitVault/Local/evidence/thanks-for-nothing-v080-20261016/research/`.
+in `${WORK_ROOT}/Local/evidence/thanks-for-nothing-v080-20261016/research/`.
 References to receipt filenames below are relative to that directory. Initial
 retrievals are recorded in `retrieval-manifest.json`; later author PDFs and all
 other artifacts are covered by `verification.json`. Acquisition is not a claim

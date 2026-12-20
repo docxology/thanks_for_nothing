@@ -55,7 +55,7 @@ These are recommendations, conditional on the author's selected record type and 
 
 ## Fresh snapshot while preserving private history
 
-Recommended preparation: retain this private repository and its history; copy only reviewed, explicitly allowlisted release files to a separate GitVault directory without `.git`, credentials, caches, private research receipts, or excluded source artifacts. Initialize that directory independently and make the one intended snapshot commit there. Git's [git-init documentation, “Description”](https://git-scm.com/docs/git-init) states that a new repository starts with an initial branch without commits. Reinitializing the existing checkout preserves its existing repository; it does not clear history.
+Recommended preparation: retain this private repository and its history; copy only reviewed, explicitly allowlisted release files to a separate workspace directory without `.git`, credentials, caches, private research receipts, or excluded source artifacts. Initialize that directory independently and make the one intended snapshot commit there. Git's [git-init documentation, “Description”](https://git-scm.com/docs/git-init) states that a new repository starts with an initial branch without commits. Reinitializing the existing checkout preserves its existing repository; it does not clear history.
 
 Before publishing the prepared repository, verify its file manifest, every included third-party asset's recorded terms, one reachable root commit, no additional refs carrying private history, reproducibility from the exported files, and the intended destination. These are future acceptance checks, not performed checks in this research assignment. Do not use a mirror push or convert the current private repository merely to satisfy the one-snapshot requirement.
 
@@ -63,7 +63,7 @@ The current [THIRD_PARTY.md](../THIRD_PARTY.md) explicitly separates original-co
 
 ## Retrieval and evidence
 
-Raw bodies, retrieval times, final URLs, HTTP status, content types, byte counts and SHA256 values are retained under the mounted GitVault volume at `Local/tmp/tfn-final-polish-20261019/research/`. `retrieval.json` binds seven successful HTTP 200 responses to their downloaded bytes. The Moore XML SHA256 is `8be1f3ef92610d36fa54549306324a5eee660360183fbd8f2abfe9b5542cce38` (61,302 bytes). `moore2015-lines.xml` adds line breaks between tags for reproducible passage locators. No complete article body is added to the repository.
+Raw bodies, retrieval times, final URLs, HTTP status, content types, byte counts and SHA256 values are retained under the approved project storage at `Local/tmp/tfn-final-polish-20261019/research/`. `retrieval.json` binds seven successful HTTP 200 responses to their downloaded bytes. The Moore XML SHA256 is `8be1f3ef92610d36fa54549306324a5eee660360183fbd8f2abfe9b5542cce38` (61,302 bytes). `moore2015-lines.xml` adds line breaks between tags for reproducible passage locators. No complete article body is added to the repository.
 
 | Scenario | Invocation | Binary observable | Captured artifact |
 | --- | --- | --- | --- |

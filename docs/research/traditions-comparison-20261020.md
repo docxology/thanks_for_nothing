@@ -336,7 +336,7 @@ earlier dossier and is repeated here for convenience.
   matching verifies custody of wording, not adequacy of interpretation. This is
   selective comparison, not a philological collation, comprehensive traditions
   survey, historical influence argument or human-efficacy finding.
-- GitVault was confirmed mounted before writing. Network bodies were processed
+- The study volume was confirmed mounted before writing. Network bodies were processed
   in memory; none was saved in the repository. Task subprocess `TMPDIR` was on
-  GitVault; no Python environment was invoked. No commits or external writes
+  workspace; no Python environment was invoked. No commits or external writes
   were made, and no further agents were delegated.
