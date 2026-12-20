@@ -1,6 +1,6 @@
 # Boundary inquiry, visual gaze and metacognitive control
 
-Research date: 2026-10-15 America/Los_Angeles; receipt timestamps are UTC. Inspected TFN baseline: `3cc98026ee29b6bb9e6e43a9c4394b3bbe743e1c` (v0.6.0). This targeted dossier supports a new intersection experiment; it does not certify its subsequent implementation, synthetic cohort results or release. The only repository file owned by this research task is this dossier. Receipt root: `/Volumes/GitVault/Local/evidence/thanks-for-nothing-v070-20261015/research/`.
+Research date: 2026-10-15 America/Los_Angeles; receipt timestamps are UTC. Inspected TFN baseline: `3cc98026ee29b6bb9e6e43a9c4394b3bbe743e1c` (v0.6.0). This targeted dossier supports a new intersection experiment; it does not certify its subsequent implementation, synthetic cohort results or release. The only repository file owned by this research task is this dossier. Receipt root: `${WORK_ROOT}/Local/evidence/thanks-for-nothing-v070-20261015/research/`.
 
 The useful intersection is **choosing visual or action-contingency observations to examine the agent's own predictive partition**. It requires separate definitions of observable dependence, monitoring, query control, access to alternative representations and independent prediction. A successful query can identify differences between stipulated channels. It cannot distinguish labels whose complete observation laws are equal, establish an ontological self/world boundary or measure human metacognitive ability.
 

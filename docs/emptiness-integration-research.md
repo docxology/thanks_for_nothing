@@ -100,14 +100,14 @@ Suggested replacement framing for the present non-reification discussion: “The
 
 ## Verification performed for this report
 
-The invocation below ran from the TFN checkout using the existing external Python 3.14 environment. Its `sys.prefix` and `sys.base_prefix` were verified on GitVault. No environment synchronization, sibling pipeline, publication or DOI operation was performed.
+The invocation below ran from the TFN checkout using the existing external Python 3.14 environment. Its `sys.prefix` and `sys.base_prefix` were verified in the selected workspace. No environment synchronization, sibling pipeline, publication or DOI operation was performed.
 
 ```sh
-env UV_PROJECT_ENVIRONMENT=/Volumes/GitVault/Local/evidence/thanks-for-nothing-20261015/venv \
-  UV_CACHE_DIR=/Volumes/GitVault/Local/evidence/thanks-for-nothing-20261015/uv-cache \
+env UV_PROJECT_ENVIRONMENT=${WORK_ROOT}/Local/evidence/thanks-for-nothing-20261015/venv \
+  UV_CACHE_DIR=${WORK_ROOT}/Local/evidence/thanks-for-nothing-20261015/uv-cache \
   UV_LINK_MODE=copy \
-  TMPDIR=/Volumes/GitVault/Local/evidence/thanks-for-nothing-emptiness-revision-20261015/research \
-  MPLCONFIGDIR=/Volumes/GitVault/Local/evidence/thanks-for-nothing-emptiness-revision-20261015/research \
+  TMPDIR=${WORK_ROOT}/Local/evidence/thanks-for-nothing-emptiness-revision-20261015/research \
+  MPLCONFIGDIR=${WORK_ROOT}/Local/evidence/thanks-for-nothing-emptiness-revision-20261015/research \
   PYTHONDONTWRITEBYTECODE=1 \
   uv run --no-sync python .omo/evidence/emptiness-integration-research/probe.py
 ```

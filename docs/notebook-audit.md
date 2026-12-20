@@ -107,7 +107,7 @@ The resumed execution evidence is in `.omo/evidence/source-reconstruction-resume
 | Digest admission, malformed inputs, replay, changed seed, source counterexamples and mathematical nulls | `uv run --no-sync pytest tests/test_source_reconstruction.py --override-ini addopts='' --cov=thanks_for_nothing.source_reconstruction --cov-report=json:.omo/evidence/source-reconstruction-resume/coverage.json` | 30 tests pass; source reconstruction coverage 100% | `pytest-rerun.txt`, `coverage.json` |
 | Combined bounded source audit | `build_source_audit(Path.cwd())` | Source digests admitted; controls finite; Yarbus transition control true and sampling mismatch positive | `audit.json` |
 | Original 1000 × 7 × 12 numerical dimensions | `run_source_reconstruction(root=Path.cwd())` | All captured arrays finite; expected dimensions recorded | `full-source-run.json`, `full-source-run.npz` |
-| External interpreter identity | `sys.prefix`, `sys.base_prefix` | Both resolved paths lie on GitVault | `runtime.json` |
+| External interpreter identity | `sys.prefix`, `sys.base_prefix` | Both resolved paths lie in the selected workspace | `runtime.json` |
 
 These scenarios establish bounded source behavior and reproducibility. They do
 not validate human gratitude outcomes, clinical benefit, eye-tracking behavior,

@@ -44,7 +44,7 @@ These observations support a more legible exact-decision figure and a clearer ca
 
 ## Retrieval and verification evidence
 
-Raw evidence is retained outside the checkout under the task's GitVault evidence directory, `Local/tmp/tfn-visual-scholarship-20261019/research/`. The directory contains fresh source PDFs, `pdftotext -layout` extracts, a retrieval receipt and verification output. Failed access is recorded separately from successful reading. PDF identity was checked through title, authors and inspected sections, not merely HTTP success.
+Raw evidence is retained outside the checkout under the task's workspace evidence directory, `Local/tmp/tfn-visual-scholarship-20261019/research/`. The directory contains fresh source PDFs, `pdftotext -layout` extracts, a retrieval receipt and verification output. Failed access is recorded separately from successful reading. PDF identity was checked through title, authors and inspected sections, not merely HTTP success.
 
 | Scenario | Invocation | Observable | Artifact |
 | --- | --- | --- | --- |

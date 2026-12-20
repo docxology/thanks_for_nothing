@@ -17,7 +17,7 @@ real source edits, invalid probabilities, semantic nulls and exact replay.
 
 Use uv, real files and numerical examples; no mocks. Keep scientific logic in
 src/thanks_for_nothing and scripts as thin orchestrators. Bind interpreter, venv,
-UV_CACHE_DIR, TMPDIR and MPLCONFIGDIR to GitVault; verify prefix and base_prefix.
+UV_CACHE_DIR, TMPDIR and MPLCONFIGDIR to the selected workspace; verify prefix and base_prefix.
 Preserve other workers' edits. Each worker owns explicit files; never revert
 another owner. Root coordinates generated outputs and publication.
 
