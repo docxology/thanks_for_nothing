@@ -26,6 +26,7 @@ review, begin with the scholarship synthesis and evidence ceilings.
 | What maintenance is planned? | [Backlog](TODO.md) |
 | Where do I find the main explanation and the exact supplemental evidence for each question? | [Manuscript reading guide](manuscript-reading-guide.md) |
 | How is the project organized and which layer owns each responsibility? | [Architecture](architecture.md) |
+| Where are the command-line options and artifact validation interfaces? | [Command and artifact interfaces](api/README.md) |
 | Where do modeling choices and inference authority live? | [Model contract](model-contract.md) |
 | How do appreciation, activity, access and conditional revision differ? | [Enacted inquiry](emptiness-practice.md) |
 | What does exhaustive analysis add to seeded practice? | [Exact decisions](exact-decisions.md) |
