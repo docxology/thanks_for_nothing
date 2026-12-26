@@ -1,3 +1,5 @@
+See [MANUSCRIPT_STATUS.md](MANUSCRIPT_STATUS.md) for edition, source-revision, evidence-scope, and publication-decision status.
+
 # Thanks for Nothing manuscript
 
 The [main text](manuscript.md), [technical supplement](supplement.md),
