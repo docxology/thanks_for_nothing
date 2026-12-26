@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.11.1
+## [Unreleased]
+
+## [0.11.1]
 
 - Use Realizing Emptiness 3.0.1 and GNN v5.2.0 on Python 3.12 through 3.14.
 - Preserve the GNN 4.1.0 runtime profile on Python 3.11 under the same Realizing Emptiness release.
