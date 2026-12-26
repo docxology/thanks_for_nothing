@@ -1,3 +1,5 @@
+manuscript_dir: docs/manuscript
+
 # Reader configuration for the pinned Template build.
 paper:
   title: "Thanks for Nothing"
@@ -11,10 +13,13 @@ authors:
   - name: "Daniel Ari Friedman"
     orcid: "0000-0001-6232-9096"
 publication:
+  release_status: "published"
   doi_status: "Original manuscript and v0.11.0 software archive, 10.5281/zenodo.23402517"
+  github_repository: "docxology/thanks_for_nothing"
   repository_url: "https://github.com/docxology/thanks_for_nothing/releases/tag/v0.11.1"
   repository_label: "Software v0.11.1 reproduction"
 metadata:
+  license: "CC-BY-4.0 (prose); MIT (code)"
   language: "en-US"
   geometry: "margin=12mm"
 render:
