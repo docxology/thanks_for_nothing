@@ -32,3 +32,28 @@ def test_reader_refuses_a_changed_publication_member(tmp_path) -> None:
     member.write_bytes(b"altered source")
     with pytest.raises(ValueError, match="differs from the release receipt"):
         checked_bytes(member, digest)
+
+
+def test_reader_reserves_space_only_for_the_two_wide_interval_layouts() -> None:
+    tables = (
+        "| Contrast; endpoint | Mean | Percentile 95% | Bootstrap t 95% | Analytic t 95% |\n"
+        "| --- | ---: | --- | --- | --- |\n"
+        "| Change | +0.002345 | missing | unavailable | unavailable |\n\n"
+        "| Regime / H | Contrast | Endpoint | Mean | Joint interval | Status |\n"
+        "| --- | --- | --- | ---: | --- | --- |\n"
+        "| Test | A | B | -0.100000 | [-0.125000, -0.075000] | estimated |\n\n"
+        "| Region | Task | Value | Mean | Comment | Status |\n"
+        "| --- | --- | --- | ---: | --- | --- |\n"
+        "| Test | A | B | +0.100000 | unchanged | estimated |"
+    )
+    source = "\n\n".join(
+        f"# {title}\n\n{tables}" if name == "S01_supplement.md" else f"# {title}"
+        for name, title in SECTIONS
+    )
+    projected = projected_sections(source)["S01_supplement.md"]
+    assert "| -------- | ----: | --------- | --------- | --------- |" in projected
+    assert "| ------- | -------- | ------- | -----: | ------------ | ------- |" in projected
+    assert r"$\lbrack -0.125000, -0.075000 \rbrack$ | estimated |" in projected
+    other = "| Region | Task | Value | Mean | Comment | Status |"
+    assert f"{other}\n| --- | --- | --- | ---: | --- | --- |" in projected
+    assert "| Change | +0.002345 | missing | unavailable | unavailable |" in projected
