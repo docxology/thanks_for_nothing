@@ -68,6 +68,20 @@ NUMBER = re.compile(
     re.VERBOSE,
 )
 INTERVAL = re.compile(r"\[([-+\u2212]?\d+(?:\.\d+)?), ([-+\u2212]?\d+(?:\.\d+)?)\]")
+# Pandoc uses the separator lengths as relative column widths in wide tables.
+# Reserve room for paired, signed bounds without changing any reported values.
+INTERVAL_TABLES = (
+    (
+        "| Contrast; endpoint | Mean | Percentile 95% | Bootstrap t 95% | Analytic t 95% |",
+        "| --- | ---: | --- | --- | --- |",
+        "| -------- | ----: | --------- | --------- | --------- |",
+    ),
+    (
+        "| Regime / H | Contrast | Endpoint | Mean | Joint interval | Status |",
+        "| --- | --- | --- | ---: | --- | --- |",
+        "| ------- | -------- | ------- | -----: | ------------ | ------- |",
+    ),
+)
 ATLAS = (
     "https://github.com/docxology/thanks_for_nothing/blob/"
     "9f0b85ee8c8333293ee5f0012c71a30f45a3b3b7/output/world_traditions.html"
@@ -121,6 +135,8 @@ def projected_sections(source: str) -> dict[str, str]:
     text = EQUATION.sub(_labelled_equation, text)
     # The shared PDF normalizer treats bare brackets containing plus signs as display math.
     text = INTERVAL.sub(r"$\\lbrack \1, \2 \\rbrack$", text)
+    for header, original, adjusted in INTERVAL_TABLES:
+        text = text.replace(f"{header}\n{original}", f"{header}\n{adjusted}")
     headings = list(re.finditer(r"(?m)^# (.+?)(?: \{[^}]+\})?$", text))
     if tuple(heading[1] for heading in headings) != tuple(title for _, title in SECTIONS):
         msg = "Retained composition does not have the complete expected section sequence"
