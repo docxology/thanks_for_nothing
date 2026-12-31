@@ -1,4 +1,7 @@
 # Copyright (c) 2026 Daniel Ari Friedman
+import re
+from pathlib import Path
+
 import pytest
 
 from thanks_for_nothing.documentation import documentation_audit
@@ -93,3 +96,28 @@ def test_partial_run_records_omitted_rendered_products_but_checks_other_outputs(
     broken_partial = documentation_audit(tmp_path, output=products, include_rendered=False)
     assert not broken_partial.all_pass
     assert broken_partial.issues[0].target == "../output/data.json"
+
+
+def test_emptiness_research_note_links_to_public_snapshot() -> None:
+    root = Path(__file__).resolve().parent.parent
+    note = (root / "docs/emptiness-integration-research.md").read_text(encoding="utf-8")
+    assert "thanks_for_nothing-private" not in note
+    pattern = r"^\[(tfn-[^\]]+)\]:\s+(\S+)\s*$"
+    definitions = dict(re.findall(pattern, note, flags=re.MULTILINE))
+    commit = "ce00ab04a6d3e41c2374903728d76893331655bb"
+    targets = {
+        "tfn-nothingness": "src/thanks_for_nothing/nothingness.py#L72-L105",
+        "tfn-loader": "src/thanks_for_nothing/specifications.py#L41-L68",
+        "tfn-contract": "docs/model-contract.md",
+    }
+    assert set(definitions) == set(targets)
+    for name, target in targets.items():
+        prefix = f"https://github.com/docxology/thanks_for_nothing/blob/{commit}/"
+        assert definitions[name] == prefix + target
+        path, _, anchor = target.partition("#")
+        local = root / path
+        assert local.is_file()
+        if anchor:
+            start, end = (int(part) for part in anchor.removeprefix("L").split("-L"))
+            line_count = len(local.read_text(encoding="utf-8").splitlines())
+            assert 1 <= start <= end <= line_count

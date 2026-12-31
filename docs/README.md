@@ -41,6 +41,7 @@ review, begin with the scholarship synthesis and evidence ceilings.
 | How should task diagrams, statistical displays and captions read? | [Visualizations](visualizations.md) |
 | How do I rebuild, qualify and inspect the project? | [Reproducibility](reproducibility.md) |
 | Which sources are omitted and how do I acquire them for local reconstruction? | [External inputs](external-inputs.md) |
+| Which versions and licenses apply to the software and archived paper? | [Verification](verification.md) |
 | How do the single public snapshot and combined Zenodo archive cross-reference one another? | [Release guide](publication-handoff.md) |
 | What can the artifacts establish, and what remains unmeasured? | [Evidence ceilings](evidence-ceilings.md) |
 | Which literatures support the argument at which access level? | [Scholarship synthesis](scholarship.md) |

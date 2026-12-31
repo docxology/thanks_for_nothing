@@ -33,6 +33,7 @@ def pipeline_case(tmp_path_factory):
         "README.md",
         "AGENTS.md",
         "CITATION.cff",
+        ".zenodo.json",
         "LICENSE",
         "LICENSE-PAPER.md",
         "THIRD_PARTY.md",
