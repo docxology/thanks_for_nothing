@@ -93,7 +93,12 @@ def _inspect_link(context: DocumentationContext, source: Path, raw: str) -> _Loc
     excluded = (
         is_product
         and not context.include_rendered
-        and destination in {context.output / "manuscript.pdf", context.output / "manuscript.html"}
+        and destination in {
+            context.output / "manuscript.pdf",
+            context.output / "manuscript.html",
+            # render_manuscript also creates the model card alongside the graphical abstracts.
+            context.output / "frontmatter/gnn-model-card.json",
+        }
     )
     reason = ""
     if not is_product and not destination.is_relative_to(context.root):

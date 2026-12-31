@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Daniel Ari Friedman
 """Release metadata consistency for thanks_for_nothing."""
 
 from __future__ import annotations

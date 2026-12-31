@@ -68,6 +68,7 @@ def test_partial_run_records_omitted_rendered_products_but_checks_other_outputs(
     docs.mkdir()
     (docs / "README.md").write_text(
         "[PDF](../output/manuscript.pdf)\n[HTML](../output/manuscript.html)\n"
+        "[Model card](../output/frontmatter/gnn-model-card.json)\n"
         "[Data](../output/data.json)\n"
     )
     products = tmp_path / "products"
@@ -75,13 +76,18 @@ def test_partial_run_records_omitted_rendered_products_but_checks_other_outputs(
     (products / "data.json").write_text("{}")
     partial = documentation_audit(tmp_path, output=products, include_rendered=False)
     assert partial.all_pass
-    assert partial.excluded_products == ("manuscript.html", "manuscript.pdf")
+    assert partial.excluded_products == (
+        "frontmatter/gnn-model-card.json",
+        "manuscript.html",
+        "manuscript.pdf",
+    )
     full = documentation_audit(tmp_path, output=products)
     assert not full.all_pass
     assert full.excluded_products == ()
     assert {row.target for row in full.issues} == {
         "../output/manuscript.pdf",
         "../output/manuscript.html",
+        "../output/frontmatter/gnn-model-card.json",
     }
     (products / "data.json").rename(products / "absent.json")
     broken_partial = documentation_audit(tmp_path, output=products, include_rendered=False)

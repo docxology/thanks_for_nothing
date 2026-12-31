@@ -19,6 +19,8 @@ review, begin with the scholarship synthesis and evidence ceilings.
 
 | Reader's question | Guide |
 | --- | --- |
+| Where can I find the setup, testing and CI guides? | [Documentation index](documentation-index.md) |
+| Which public repository requirements and checks apply here? | [Repository standard](repository-standard.md) · [Verification steps](verification.md) |
 | What should I check when editing documentation or the paper? | [Documentation contributor guide](AGENTS.md) · [Manuscript contributor guide](manuscript/AGENTS.md) |
 | Where are the paper's canonical source and the pinned offline reader build? | [Manuscript source and render guide](manuscript/README.md) |
 | What are the original research questions and interpretation boundaries? | [Research contract](CONTEXT.md) |
