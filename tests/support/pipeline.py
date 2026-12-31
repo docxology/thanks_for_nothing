@@ -37,7 +37,10 @@ def pipeline_case(tmp_path_factory):
         "LICENSE-PAPER.md",
         "THIRD_PARTY.md",
         "CHANGELOG.md",
+        # The reproducibility guide links to these published replay checks.
+        "tests/test_published_practice_replay.py",
     ):
+        (root / filename).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / filename, root / filename)
     specifications = root / "models"
     shutil.copytree(ROOT / "src/thanks_for_nothing/models", specifications)
