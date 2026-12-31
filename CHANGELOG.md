@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Distinguish the archived 0.11.0 manuscript metadata from the 0.11.1 software
+  reproduction in the verification guide and manuscript status.
+- Point the Realizing Emptiness research note's baseline links at the public
+  v0.11.0 snapshot instead of the unavailable private repository.
+
 ## [0.11.1]
 
 - Use Realizing Emptiness 3.0.1 and GNN v5.2.0 on Python 3.12 through 3.14.
